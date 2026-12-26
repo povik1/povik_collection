@@ -1,0 +1,136 @@
+{
+  "countries": {
+    "empire": {
+      "name": "Российская империя",
+      "capital": "Санкт-Петербург",
+      "coordinates": [30.3158, 59.9391],
+      "modernCapital": { "name": "Москва", "coordinates": [37.6173, 55.7558] },
+      "historical": true,
+      "flag": "empire.svg"
+    },
+    "ussr": {
+      "name": "СССР",
+      "capital": "Москва",
+      "coordinates": [37.6173, 55.7558],
+      "historical": true,
+      "flag": "ussr.svg"
+    }
+  },
+  "albums": [
+    {
+      "id": "europe",
+      "name": "Европейский",
+      "pages": [
+        [
+          {
+            "id": "eu-001", "country": "empire", "denomination": "25 рублей", "year": 1909,
+            "photos": [
+              { "file": "IMG_8823.jpeg", "corners": [60,258,1122,308,1102,942,33,914] },
+              { "file": "IMG_8822.jpeg", "corners": [1219,41,1247,1096,610,1122,574,52] }
+            ]
+          },
+          {
+            "id": "eu-002", "country": "empire", "denomination": "5 рублей", "year": 1909,
+            "photos": [
+              { "file": "IMG_8822.jpeg", "corners": [597,1108,0,1102,11,147,574,165] },
+              { "file": "IMG_8823.jpeg", "corners": [70,1522,51,928,995,912,1007,1499] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-003", "country": "ussr", "denomination": "500 рублей", "year": 1991,
+            "photos": [
+              { "file": "IMG_8824.jpeg", "corners": [189,63,1076,63,1079,492,190,493] },
+              { "file": "IMG_8825.jpeg", "corners": [124,14,1006,76,1006,484,117,460] }
+            ]
+          },
+          {
+            "id": "eu-004", "country": "ussr", "denomination": "100 рублей", "year": 1991,
+            "photos": [
+              { "file": "IMG_8824.jpeg", "corners": [119,572,1004,579,1004,1009,115,1008] },
+              { "file": "IMG_8825.jpeg", "corners": [194,551,1075,563,1074,984,196,993] }
+            ]
+          },
+          {
+            "id": "eu-005", "country": "ussr", "denomination": "50 рублей", "year": 1991,
+            "photos": [
+              { "file": "IMG_8824.jpeg", "corners": [177,1089,1055,1078,1061,1519,181,1528] },
+              { "file": "IMG_8825.jpeg", "corners": [141,1065,1015,1064,1006,1485,141,1494] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-006", "country": "ussr", "denomination": "50 рублей", "year": 1961,
+            "photos": [
+              { "file": "IMG_8826.jpeg", "corners": [1484,296,1489,1087,1095,1098,1088,295] },
+              { "file": "IMG_8827.jpeg", "corners": [126,54,903,122,901,489,111,456] }
+            ]
+          },
+          {
+            "id": "eu-007", "country": "ussr", "denomination": "25 рублей", "year": 1961,
+            "photos": [
+              { "file": "IMG_8826.jpeg", "corners": [941,317,932,1016,576,1017,585,309] },
+              { "file": "IMG_8827.jpeg", "corners": [197,624,885,627,885,967,195,981] }
+            ]
+          },
+          {
+            "id": "eu-008", "country": "ussr", "denomination": "10 рублей", "year": 1961,
+            "photos": [
+              { "file": "IMG_8826.jpeg", "corners": [439,308,440,1024,58,1033,67,304] },
+              { "file": "IMG_8827.jpeg", "corners": [185,1117,890,1109,886,1459,182,1479] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-009", "country": "ussr", "denomination": "10 рублей", "year": 1991,
+            "photos": [
+              { "file": "IMG_8828.jpeg", "corners": [1450,212,1450,951,1090,959,1089,211] },
+              { "file": "IMG_8829.jpeg", "corners": [321,122,1022,152,1026,489,320,483] }
+            ]
+          },
+          {
+            "id": "eu-010", "country": "ussr", "denomination": "5 рублей", "year": 1961,
+            "photos": [
+              { "file": "IMG_8828.jpeg", "corners": [938,333,969,1008,619,1032,584,346] },
+              { "file": "IMG_8829.jpeg", "corners": [271,602,916,627,910,954,260,949] }
+            ]
+          },
+          {
+            "id": "eu-011", "country": "ussr", "denomination": "3 рубля", "year": 1961,
+            "photos": [
+              { "file": "IMG_8828.jpeg", "corners": [406,358,418,1052,53,1065,40,360] },
+              { "file": "IMG_8829.jpeg", "corners": [248,1144,903,1122,903,1450,249,1475] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-012", "country": "ussr", "denomination": "3 рубля", "year": 1991,
+            "photos": [
+              { "file": "IMG_8831.jpeg", "corners": [1421,339,1408,993,1092,1010,1083,347] },
+              { "file": "IMG_8830.jpeg", "corners": [295,186,932,191,935,506,288,502] }
+            ]
+          },
+          {
+            "id": "eu-013", "country": "ussr", "denomination": "1 рубль", "year": 1991,
+            "photos": [
+              { "file": "IMG_8830.jpeg", "corners": [251,670,848,683,844,989,240,976] },
+              { "file": "IMG_8831.jpeg", "corners": [895,448,922,1059,612,1080,575,462] }
+            ]
+          },
+          {
+            "id": "eu-014", "country": "ussr", "denomination": "1 рубль", "year": 1961,
+            "photos": [
+              { "file": "IMG_8830.jpeg", "corners": [421,1149,1007,1112,1030,1430,436,1464] },
+              { "file": "IMG_8831.jpeg", "corners": [429,290,428,905,105,900,104,274] }
+            ]
+          }
+        ]
+      ]
+    },
+    { "id": "world", "name": "Остальной мир", "pages": [] }
+  ]
+}
