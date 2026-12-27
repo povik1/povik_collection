@@ -14,6 +14,15 @@
       "coordinates": [37.6173, 55.7558],
       "historical": true,
       "flag": "ussr.svg"
+    },
+    "ukraine": {
+      "name": "Украина",
+      "capital": "Киев",
+      "coordinates": [
+        30.5236,
+        50.45
+      ],
+      "flag": "ukraine.svg"
     }
   },
   "albums": [
@@ -126,6 +135,121 @@
             "photos": [
               { "file": "IMG_8830.jpeg", "corners": [421,1149,1007,1112,1030,1430,436,1464] },
               { "file": "IMG_8831.jpeg", "corners": [429,290,428,905,105,900,104,274] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-015", "country": "ukraine", "denomination": "20000 карбованцев", "year": 1996,
+            "photos": [
+              {"file": "IMG_8832.jpeg", "corners": [53, 44, 897, 39, 899, 421, 61, 427]},
+              {"file": "IMG_8833.jpeg", "corners": [307, 159, 1105, 91, 1110, 459, 308, 487]}
+            ]
+          },
+          {
+            "id": "eu-016", "country": "ukraine", "denomination": "5000 карбованцев", "year": 1995,
+            "photos": [
+              {"file": "IMG_8832.jpeg", "corners": [237, 359, 921, 357, 926, 705, 241, 708]},
+              {"file": "IMG_8833.jpeg", "corners": [287, 661, 942, 650, 947, 993, 292, 984]}
+            ]
+          },
+          {
+            "id": "eu-017", "country": "ukraine", "denomination": "1000 карбованцев", "year": 1992,
+            "photos": [
+              {"file": "IMG_8832.jpeg", "corners": [236, 918, 902, 901, 912, 1231, 246, 1243]},
+              {"file": "IMG_8833.jpeg", "corners": [307, 1182, 962, 1207, 963, 1535, 313, 1494]}
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-018", "country": "ukraine", "denomination": "500 карбованцев", "year": 1992,
+            "photos": [
+              {"file": "IMG_8834.jpeg", "corners": [238, 138, 867, 129, 873, 452, 237, 458]},
+              {"file": "IMG_8835.jpeg", "corners": [298, 190, 895, 157, 900, 467, 302, 480]}
+            ]
+          },
+          {
+            "id": "eu-019", "country": "ukraine", "denomination": "200 карбованцев", "year": 1992,
+            "photos": [
+              {"file": "IMG_8834.jpeg", "corners": [297, 656, 949, 642, 958, 976, 305, 995]},
+              {"file": "IMG_8835.jpeg", "corners": [236, 666, 845, 661, 844, 976, 237, 966]}
+            ]
+          },
+          {
+            "id": "eu-020", "country": "ukraine", "denomination": "100 карбованцев", "year": 1991,
+            "photos": [
+              {"file": "IMG_8834.jpeg", "corners": [205, 1181, 861, 1172, 866, 1516, 210, 1522]},
+              {"file": "IMG_8835.jpeg", "corners": [326, 1142, 942, 1166, 949, 1490, 321, 1463]}
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-021", "country": "ukraine", "denomination": "50 карбованцев", "year": 1991,
+            "photos": [
+              {"file": "IMG_8836.jpeg", "corners": [270, 160, 915, 141, 927, 467, 278, 489]},
+              {"file": "IMG_8837.jpeg", "corners": [281, 145, 915, 126, 916, 452, 280, 458]}
+            ]
+          },
+          {
+            "id": "eu-022", "country": "ukraine", "denomination": "25 карбованцев", "year": 1991,
+            "photos": [
+              {"file": "IMG_8836.jpeg", "corners": [216, 684, 855, 664, 871, 991, 234, 1014]},
+              {"file": "IMG_8837.jpeg", "corners": [342, 641, 989, 644, 987, 975, 346, 970]}
+            ]
+          },
+          {
+            "id": "eu-023", "country": "ukraine", "denomination": "10 карбованцев", "year": 1991,
+            "photos": [
+              {"file": "IMG_8836.jpeg", "corners": [360, 1193, 1005, 1160, 1021, 1495, 372, 1517]},
+              {"file": "IMG_8837.jpeg", "corners": [223, 1134, 851, 1156, 847, 1484, 221, 1439]}
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-024", "country": "ukraine", "denomination": "5 карбованцев", "year": 1991,
+            "photos": [
+              {"file": "IMG_8838.jpeg", "corners": [221, 160, 865, 144, 875, 468, 222, 482]},
+              {"file": "IMG_8839.jpeg", "corners": [317, 174, 947, 162, 951, 475, 321, 485]}
+            ]
+          },
+          {
+            "id": "eu-025", "country": "ukraine", "denomination": "3 карбованца", "year": 1991,
+            "photos": [
+              {"file": "IMG_8838.jpeg", "corners": [351, 666, 1025, 658, 1034, 994, 369, 1006]},
+              {"file": "IMG_8839.jpeg", "corners": [189, 668, 814, 667, 817, 990, 188, 988]}
+            ]
+          },
+          {
+            "id": "eu-026", "country": "ukraine", "denomination": "1 карбованец", "year": 1991,
+            "photos": [
+              {"file": "IMG_8838.jpeg", "corners": [265, 1201, 944, 1197, 950, 1535, 271, 1535]},
+              {"file": "IMG_8839.jpeg", "corners": [288, 1177, 925, 1179, 935, 1520, 284, 1483]}
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-027", "country": "ukraine", "denomination": "10 гривен", "year": 2000,
+            "photos": [
+              {"file": "IMG_8840.jpeg", "corners": [80, 1057, 64, 177, 476, 166, 486, 1049]},
+              {"file": "IMG_8841.jpeg", "corners": [267, 180, 1027, 137, 1038, 517, 264, 546]}
+            ]
+          },
+          {
+            "id": "eu-028", "country": "ukraine", "denomination": "1 гривна", "year": 1992,
+            "photos": [
+              {"file": "IMG_8840.jpeg", "corners": [561, 878, 564, 58, 985, 60, 983, 885]},
+              {"file": "IMG_8841.jpeg", "corners": [139, 623, 909, 598, 929, 1009, 142, 1018]}
+            ]
+          },
+          {
+            "id": "eu-029", "country": "ukraine", "denomination": "1 гривна", "year": 2014,
+            "photos": [
+              {"file": "IMG_8840.jpeg", "corners": [1105, 867, 1087, 150, 1490, 128, 1508, 857]},
+              {"file": "IMG_8841.jpeg", "corners": [231, 1112, 911, 1139, 907, 1519, 225, 1476]}
             ]
           }
         ]
