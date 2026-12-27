@@ -23,6 +23,25 @@
         50.45
       ],
       "flag": "ukraine.svg"
+    },
+    "russia": {
+      "name": "Россия",
+      "capital": "Москва",
+      "coordinates": [37.6173, 55.7558],
+      "flag": "russia.svg"
+    },
+    "belarus": {
+      "name": "Беларусь",
+      "capital": "Минск",
+      "coordinates": [27.56653, 53.90019],
+      "flag": "belarus.svg"
+    },
+    "poland-prl": {
+      "name": "Польша (ПНР)",
+      "capital": "Варшава",
+      "coordinates": [21.01178, 52.22977],
+      "historical": true,
+      "flag": "poland.svg"
     }
   },
   "albums": [
@@ -250,6 +269,199 @@
             "photos": [
               {"file": "IMG_8840.jpeg", "corners": [1105, 867, 1087, 150, 1490, 128, 1508, 857]},
               {"file": "IMG_8841.jpeg", "corners": [231, 1112, 911, 1139, 907, 1519, 225, 1476]}
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-030", "country": "russia", "denomination": "1000 рублей", "year": 1993,
+            "photos": [
+              { "file": "eu-011-a.jpg", "corners": [150,302,1596,308,1598,940,160,948] },
+              { "file": "eu-011-b.jpg", "corners": [304,198,1816,156,1816,838,298,850] }
+            ]
+          },
+          {
+            "id": "eu-031", "country": "russia", "denomination": "100 рублей", "year": 1993,
+            "photos": [
+              { "file": "eu-011-a.jpg", "corners": [278,1194,1494,1200,1488,1728,282,1730] },
+              { "file": "eu-011-b.jpg", "corners": [408,1120,1692,1102,1702,1674,414,1680] }
+            ]
+          },
+          {
+            "id": "eu-032", "country": "russia", "denomination": "100 рублей", "year": 2015,
+            "photos": [
+              { "file": "eu-011-a.jpg", "corners": [1594,1904,1588,2486,196,2520,188,1922] },
+              { "file": "eu-011-b.jpg", "corners": [310,2502,300,1876,1804,1882,1804,2532] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-033", "country": "russia", "denomination": "100 рублей", "year": 1997,
+            "photos": [
+              { "file": "eu-012-a.jpg", "corners": [146,196,1630,160,1658,794,166,832] },
+              { "file": "eu-012-b.jpg", "corners": [174,88,1800,10,1810,720,174,770] }
+            ]
+          },
+          {
+            "id": "eu-034", "country": "russia", "denomination": "50 рублей", "year": 1997,
+            "photos": [
+              { "file": "eu-012-a.jpg", "corners": [126,1012,1614,980,1628,1624,142,1652] },
+              { "file": "eu-012-b.jpg", "corners": [234,968,1856,922,1876,1632,248,1662] }
+            ]
+          },
+          {
+            "id": "eu-035", "country": "russia", "denomination": "10 рублей", "year": 1997,
+            "photos": [
+              { "file": "eu-012-a.jpg", "corners": [226,1844,1708,1798,1726,2434,246,2480] },
+              { "file": "eu-012-b.jpg", "corners": [170,1856,1796,1850,1798,2552,190,2532] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-036", "country": "belarus", "denomination": "1000 рублей", "year": 1992,
+            "photos": [
+              { "file": "eu-013-a.jpg", "corners": [288,216,1434,190,1438,764,310,790] },
+              { "file": "eu-013-b.jpg", "corners": [448,284,1588,246,1596,824,466,850] }
+            ]
+          },
+          {
+            "id": "eu-037", "country": "belarus", "denomination": "100 рублей", "year": 1992,
+            "photos": [
+              { "file": "eu-013-a.jpg", "corners": [544,1132,1646,1094,1656,1630,568,1666] },
+              { "file": "eu-013-b.jpg", "corners": [282,1184,1376,1178,1372,1712,292,1710] }
+            ]
+          },
+          {
+            "id": "eu-038", "country": "belarus", "denomination": "50 рублей", "year": 1992,
+            "photos": [
+              { "file": "eu-013-a.jpg", "corners": [482,1968,1564,1950,1564,2468,496,2486] },
+              { "file": "eu-013-b.jpg", "corners": [398,2028,1476,2020,1482,2536,422,2522] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-039", "country": "belarus", "denomination": "50 копеек", "year": 1992,
+            "photos": [
+              { "file": "eu-014-a.jpg", "corners": [352,514,1320,494,1330,982,368,1004] },
+              { "file": "eu-014-b.jpg", "corners": [512,132,1706,108,1692,726,516,732] }
+            ]
+          },
+          {
+            "id": "eu-040", "country": "belarus", "denomination": "25 рублей", "year": 1992,
+            "photos": [
+              { "file": "eu-014-a.jpg", "corners": [544,1286,1492,1278,1494,1748,546,1758] },
+              { "file": "eu-014-b.jpg", "corners": [334,1096,1482,1078,1482,1646,356,1650] }
+            ]
+          },
+          {
+            "id": "eu-041", "country": "belarus", "denomination": "10 рублей", "year": 1992,
+            "photos": [
+              { "file": "eu-014-a.jpg", "corners": [448,2042,1384,2022,1388,2480,460,2506] },
+              { "file": "eu-014-b.jpg", "corners": [494,1970,1614,1992,1600,2528,508,2488] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-042", "country": "belarus", "denomination": "3 рубля", "year": 1992,
+            "photos": [
+              { "file": "eu-015-a.jpg", "corners": [568,248,1850,224,1862,858,588,886] },
+              { "file": "eu-015-b.jpg", "corners": [807,456,813,1067,507,1061,510,455] }
+            ]
+          },
+          {
+            "id": "eu-043", "country": "belarus", "denomination": "1 рубль", "year": 1992,
+            "photos": [
+              { "file": "eu-015-a.jpg", "corners": [792,1236,2044,1234,2038,1866,790,1868] },
+              { "file": "eu-015-b.jpg", "corners": [332,375,341,964,43,966,44,382] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-044", "country": "belarus", "denomination": "5000 рублей", "year": 2000,
+            "photos": [
+              { "file": "eu-016-b.jpg", "corners": [248,118,1762,62,1764,820,258,850] },
+              { "file": "eu-016-a.jpg", "corners": [270,164,1772,172,1766,906,286,910] }
+            ]
+          },
+          {
+            "id": "eu-045", "country": "belarus", "denomination": "1000 рублей", "year": 2000,
+            "photos": [
+              { "file": "eu-016-b.jpg", "corners": [232,966,1736,934,1738,1674,256,1684] },
+              { "file": "eu-016-a.jpg", "corners": [314,1020,1792,1022,1776,1730,326,1736] }
+            ]
+          },
+          {
+            "id": "eu-046", "country": "belarus", "denomination": "500 рублей", "year": 2000,
+            "photos": [
+              { "file": "eu-016-b.jpg", "corners": [338,1800,1824,1786,1824,2500,366,2482] },
+              { "file": "eu-016-a.jpg", "corners": [250,1838,1690,1840,1668,2502,260,2518] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-047", "country": "belarus", "denomination": "100 рублей", "year": 2000,
+            "photos": [
+              { "file": "eu-017-b.jpg", "corners": [148,74,1874,20,1844,832,178,858] },
+              { "file": "eu-017-a.jpg", "corners": [88,376,1496,392,1494,1030,102,1026] }
+            ]
+          },
+          {
+            "id": "eu-048", "country": "belarus", "denomination": "50 рублей", "year": 2000,
+            "photos": [
+              { "file": "eu-017-b.jpg", "corners": [30,1004,1648,1012,1620,1736,72,1708] },
+              { "file": "eu-017-a.jpg", "corners": [264,1174,1626,1148,1630,1756,286,1790] }
+            ]
+          },
+          {
+            "id": "eu-049", "country": "belarus", "denomination": "20 рублей", "year": 2000,
+            "photos": [
+              { "file": "eu-017-b.jpg", "corners": [118,1896,1698,1902,1674,2556,170,2528] },
+              { "file": "eu-017-a.jpg", "corners": [220,1924,1578,1914,1560,2492,236,2520] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-050", "country": "poland-prl", "denomination": "10000 злотых", "year": 1988,
+            "photos": [
+              { "file": "eu-018-a.jpg", "corners": [358,328,1644,304,1644,898,364,914] },
+              { "file": "eu-018-b.jpg", "corners": [72,56,1608,10,1614,726,84,750] }
+            ]
+          },
+          {
+            "id": "eu-051", "country": "poland-prl", "denomination": "5000 злотых", "year": 1982,
+            "photos": [
+              { "file": "eu-018-a.jpg", "corners": [332,1114,1602,1100,1600,1674,342,1682] },
+              { "file": "eu-018-b.jpg", "corners": [142,990,1662,974,1658,1670,162,1664] }
+            ]
+          },
+          {
+            "id": "eu-052", "country": "poland-prl", "denomination": "1000 злотых", "year": 1982,
+            "photos": [
+              { "file": "eu-018-a.jpg", "corners": [334,1868,1580,1874,1570,2416,340,2416] },
+              { "file": "eu-018-b.jpg", "corners": [182,1904,1682,1904,1682,2558,216,2540] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-053", "country": "poland-prl", "denomination": "500 злотых", "year": 1982,
+            "photos": [
+              { "file": "eu-019-a.jpg", "corners": [596,224,2180,174,2186,896,622,940] },
+              { "file": "eu-019-b.jpg", "corners": [598,176,2218,128,2210,876,612,898] }
+            ]
+          },
+          {
+            "id": "eu-054", "country": "poland-prl", "denomination": "50 злотых", "year": 1988,
+            "photos": [
+              { "file": "eu-019-a.jpg", "corners": [658,1178,2214,1142,2218,1840,678,1864] },
+              { "file": "eu-019-b.jpg", "corners": [594,1144,2178,1126,2174,1832,616,1828] }
             ]
           }
         ]
