@@ -42,6 +42,92 @@
       "coordinates": [21.01178, 52.22977],
       "historical": true,
       "flag": "poland.svg"
+    },
+    "sfry": {
+      "name": "Югославия (СФРЮ)",
+      "capital": "Белград",
+      "coordinates": [20.457, 44.818],
+      "historical": true,
+      "flag": "sfry.svg"
+    },
+    "fry": {
+      "name": "Югославия (СРЮ)",
+      "capital": "Белград",
+      "coordinates": [20.457, 44.818],
+      "historical": true,
+      "flag": "fry.svg"
+    },
+    "slovenia": {
+      "name": "Словения",
+      "capital": "Любляна",
+      "coordinates": [14.506, 46.051],
+      "flag": "slovenia.svg"
+    },
+    "austria": {
+      "name": "Австрия",
+      "capital": "Вена",
+      "coordinates": [16.3725, 48.2083],
+      "flag": "austria.svg"
+    },
+    "croatia": {
+      "name": "Хорватия",
+      "capital": "Загреб",
+      "coordinates": [15.977, 45.813],
+      "flag": "croatia.svg"
+    },
+    "bosnia": {
+      "name": "Босния и Герцеговина",
+      "capital": "Сараево",
+      "coordinates": [18.413, 43.8564],
+      "flag": "bosnia.svg"
+    },
+    "bulgaria": {
+      "name": "Болгария",
+      "capital": "София",
+      "coordinates": [23.322, 42.698],
+      "flag": "bulgaria.svg"
+    },
+    "greece": {
+      "name": "Греция",
+      "capital": "Афины",
+      "coordinates": [23.728, 37.984],
+      "flag": "greece.svg"
+    },
+    "italy": {
+      "name": "Италия",
+      "capital": "Рим",
+      "coordinates": [12.483, 41.893],
+      "flag": "italy.svg"
+    },
+    "sweden": {
+      "name": "Швеция",
+      "capital": "Стокгольм",
+      "coordinates": [18.069, 59.329],
+      "flag": "sweden.svg"
+    },
+    "estonia": {
+      "name": "Эстония",
+      "capital": "Таллин",
+      "coordinates": [24.745, 59.437],
+      "flag": "estonia.svg"
+    },
+    "uk": {
+      "name": "Великобритания",
+      "capital": "Лондон",
+      "coordinates": [-0.1275, 51.5072],
+      "flag": "uk.svg"
+    },
+    "slovakia": {
+      "name": "Словакия",
+      "capital": "Братислава",
+      "coordinates": [17.109, 48.152],
+      "flag": "slovakia.svg"
+    },
+    "lithuania": {
+      "name": "Литва",
+      "capital": "Вильнюс",
+      "coordinates": [25.28, 54.687],
+      "flag": "lithuania.svg"
     }
   },
   "albums": [
@@ -462,6 +548,245 @@
             "photos": [
               { "file": "eu-019-a.jpg", "corners": [658,1178,2214,1142,2218,1840,678,1864] },
               { "file": "eu-019-b.jpg", "corners": [594,1144,2178,1126,2174,1832,616,1828] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-055", "country": "sfry", "denomination": "50000 динаров", "year": 1988,
+            "photos": [
+              { "file": "eu-020-a.jpg", "corners": [120,208,1736,212,1728,948,132,948] },
+              { "file": "eu-020-b.jpg", "corners": [204,372,1768,320,1784,1044,212,1076] }
+            ]
+          },
+          {
+            "id": "eu-056", "country": "sfry", "denomination": "5000 динаров", "year": 1991,
+            "photos": [
+              { "file": "eu-020-a.jpg", "corners": [148,980,1672,1004,1648,1712,148,1688] },
+              { "file": "eu-020-b.jpg", "corners": [264,1132,1772,1072,1796,1800,300,1824] }
+            ]
+          },
+          {
+            "id": "eu-057", "country": "sfry", "denomination": "5000 динаров", "year": 1985,
+            "photos": [
+              { "file": "eu-020-a.jpg", "corners": [208,1768,1676,1796,1648,2416,216,2400] },
+              { "file": "eu-020-b.jpg", "corners": [272,1900,1740,1892,1752,2552,304,2516] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-058", "country": "sfry", "denomination": "1000 динаров", "year": 1991,
+            "photos": [
+              { "file": "eu-021-a.jpg", "corners": [228,228,1768,228,1772,964,232,964] },
+              { "file": "eu-021-b.jpg", "corners": [128,232,1700,172,1724,920,136,960] }
+            ]
+          },
+          {
+            "id": "eu-059", "country": "sfry", "denomination": "100 динаров", "year": 1991,
+            "photos": [
+              { "file": "eu-021-a.jpg", "corners": [104,1076,1528,1020,1548,1692,136,1716] },
+              { "file": "eu-021-b.jpg", "corners": [376,1020,1860,1040,1856,1756,356,1704] }
+            ]
+          },
+          {
+            "id": "eu-060", "country": "fry", "denomination": "1000000000 динаров", "year": 1993,
+            "photos": [
+              { "file": "eu-021-a.jpg", "corners": [100,1724,1780,1736,1764,2480,104,2480] },
+              { "file": "eu-021-b.jpg", "corners": [136,1776,1892,1804,1916,2556,148,2520] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-061", "country": "slovenia", "denomination": "100 толаров", "year": 2003,
+            "photos": [
+              { "file": "eu-022-a.jpg", "corners": [320,428,1504,420,1504,1020,320,1028] },
+              { "file": "eu-022-b.jpg", "corners": [244,232,1596,188,1604,880,252,904] }
+            ]
+          },
+          {
+            "id": "eu-062", "country": "slovenia", "denomination": "10 толаров", "year": 1992,
+            "photos": [
+              { "file": "eu-022-a.jpg", "corners": [282,1224,1308,1224,1312,1736,284,1740] },
+              { "file": "eu-022-b.jpg", "corners": [472,1128,1660,1112,1664,1696,484,1708] }
+            ]
+          },
+          {
+            "id": "eu-063", "country": "austria", "denomination": "100 шиллингов", "year": 1944,
+            "photos": [
+              { "file": "eu-022-a.jpg", "corners": [120,1748,1416,1752,1404,2452,124,2444] },
+              { "file": "eu-022-b.jpg", "corners": [356,1724,1848,1700,1872,2528,400,2500] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-064", "country": "croatia", "denomination": "50000 динаров", "year": 1993,
+            "photos": [
+              { "file": "eu-023-a.jpg", "corners": [452,560,1632,516,1644,1120,480,1152] },
+              { "file": "eu-023-b.jpg", "corners": [2024,1516,1448,1504,1456,376,2032,380] }
+            ]
+          },
+          {
+            "id": "eu-065", "country": "croatia", "denomination": "25 динаров", "year": 1991,
+            "photos": [
+              { "file": "eu-023-a.jpg", "corners": [652,1352,1612,1324,1624,1856,672,1880] },
+              { "file": "eu-023-b.jpg", "corners": [1256,1348,720,1336,740,404,1268,408] }
+            ]
+          },
+          {
+            "id": "eu-066", "country": "croatia", "denomination": "1 динар", "year": 1991,
+            "photos": [
+              { "file": "eu-023-a.jpg", "corners": [688,2100,1596,2132,1584,2559,684,2532] },
+              { "file": "eu-023-b.jpg", "corners": [496,1324,44,1340,24,456,472,436] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-067", "country": "bosnia", "denomination": "50 конвертируемых марок", "year": 2019,
+            "photos": [
+              { "file": "eu-024-a.jpg", "corners": [2184,116,2188,1504,1508,1492,1520,124] },
+              { "file": "eu-024-b.jpg", "corners": [308,284,1756,228,1768,932,328,972] }
+            ]
+          },
+          {
+            "id": "eu-068", "country": "bosnia", "denomination": "10 конвертируемых марок", "year": 2017,
+            "photos": [
+              { "file": "eu-024-a.jpg", "corners": [1348,296,1348,1508,752,1500,768,308] },
+              { "file": "eu-024-b.jpg", "corners": [308,1136,1584,1124,1592,1760,324,1752] }
+            ]
+          },
+          {
+            "id": "eu-069", "country": "bosnia", "denomination": "10 конвертируемых марок", "year": 2024,
+            "photos": [
+              { "file": "eu-024-a.jpg", "corners": [572,372,576,1552,4,1556,12,392] },
+              { "file": "eu-024-b.jpg", "corners": [276,1936,1520,1972,1508,2559,288,2520] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-070", "country": "bulgaria", "denomination": "50 левов", "year": 1992,
+            "photos": [
+              { "file": "eu-025-a.jpg", "corners": [342,464,1472,436,1484,996,348,1020] },
+              { "file": "eu-025-b.jpg", "corners": [392,416,1572,376,1568,984,380,984] }
+            ]
+          },
+          {
+            "id": "eu-071", "country": "bulgaria", "denomination": "20 левов", "year": 1991,
+            "photos": [
+              { "file": "eu-025-a.jpg", "corners": [452,1256,1516,1216,1536,1740,468,1784] },
+              { "file": "eu-025-b.jpg", "corners": [352,1208,1464,1240,1448,1808,336,1744] }
+            ]
+          },
+          {
+            "id": "eu-072", "country": "bulgaria", "denomination": "2 лева", "year": 1974,
+            "photos": [
+              { "file": "eu-025-a.jpg", "corners": [520,2020,1484,1984,1500,2468,552,2516] },
+              { "file": "eu-025-b.jpg", "corners": [388,1996,1400,2084,1380,2559,376,2496] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-073", "country": "bosnia", "denomination": "50000 динаров (Республика Сербская)", "year": 1993,
+            "photos": [
+              { "file": "eu-026-a.jpg", "corners": [256,736,2312,708,2320,1676,264,1712] },
+              { "file": "eu-026-b.jpg", "corners": [236,744,2364,712,2392,1740,240,1752] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-074", "country": "greece", "denomination": "500 драхм", "year": 1983,
+            "photos": [
+              { "file": "eu-027-a.jpg", "corners": [92,512,1436,476,1448,1092,104,1120] },
+              { "file": "eu-027-b.jpg", "corners": [272,552,1596,468,1640,1108,276,1140] }
+            ]
+          },
+          {
+            "id": "eu-075", "country": "greece", "denomination": "100 драхм", "year": 1978,
+            "photos": [
+              { "file": "eu-027-a.jpg", "corners": [68,1256,1400,1256,1400,1820,80,1808] },
+              { "file": "eu-027-b.jpg", "corners": [324,1300,1684,1256,1704,1852,340,1860] }
+            ]
+          },
+          {
+            "id": "eu-076", "country": "greece", "denomination": "2000000000 драхм", "year": 1944,
+            "photos": [
+              { "file": "eu-027-b.jpg", "corners": [412,2048,1616,2032,1636,2559,452,2540] },
+              { "file": "eu-027-a.jpg", "corners": [168,1972,1324,2012,1308,2508,168,2464] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-077", "country": "italy", "denomination": "1000 лир", "year": 1990,
+            "photos": [
+              { "file": "eu-028-a.jpg", "corners": [532,640,1500,612,1504,1144,540,1164] },
+              { "file": "eu-028-b.jpg", "corners": [326,592,1304,568,1308,1108,336,1116] }
+            ]
+          },
+          {
+            "id": "eu-078", "country": "sweden", "denomination": "20 крон", "year": 2006,
+            "photos": [
+              { "file": "eu-028-a.jpg", "corners": [572,1316,1612,1316,1612,1892,584,1872] },
+              { "file": "eu-028-b.jpg", "corners": [264,1284,1276,1272,1284,1848,260,1844] }
+            ]
+          },
+          {
+            "id": "eu-079", "country": "estonia", "denomination": "2 кроны", "year": 1992,
+            "photos": [
+              { "file": "eu-028-a.jpg", "corners": [408,1992,1592,2004,1608,2559,428,2544] },
+              { "file": "eu-028-b.jpg", "corners": [284,1952,1484,1984,1476,2559,292,2512] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-080", "country": "uk", "denomination": "20 фунтов стерлингов", "year": 2006,
+            "photos": [
+              { "file": "eu-029-a.jpg", "corners": [12,488,1296,424,1304,1124,20,1160] },
+              { "file": "eu-029-b.jpg", "corners": [284,456,1560,388,1580,1088,284,1116] }
+            ]
+          },
+          {
+            "id": "eu-081", "country": "uk", "denomination": "10 фунтов стерлингов", "year": 2016,
+            "photos": [
+              { "file": "eu-029-a.jpg", "corners": [208,1280,1344,1256,1364,1860,224,1864] },
+              { "file": "eu-029-b.jpg", "corners": [248,1248,1384,1224,1404,1836,260,1832] }
+            ]
+          },
+          {
+            "id": "eu-082", "country": "uk", "denomination": "5 фунтов стерлингов", "year": 2015,
+            "photos": [
+              { "file": "eu-029-a.jpg", "corners": [120,2012,1188,2028,1192,2559,132,2548] },
+              { "file": "eu-029-b.jpg", "corners": [428,1992,1524,1996,1536,2559,448,2528] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-083", "country": "slovakia", "denomination": "0 евро · Ломницкий Штит (сувенир)", "year": 2022,
+            "photos": [
+              { "file": "eu-030-a.jpg", "corners": [380,1668,328,472,992,452,1024,1668] },
+              { "file": "eu-030-b.jpg", "corners": [392,500,1528,464,1528,1104,388,1100] }
+            ]
+          },
+          {
+            "id": "eu-084", "country": "ukraine", "denomination": "0 евро · Киев, Софийский собор (сувенир)", "year": 2024,
+            "photos": [
+              { "file": "eu-030-a.jpg", "corners": [1088,1712,1068,484,1744,468,1748,1708] },
+              { "file": "eu-030-b.jpg", "corners": [412,1172,1564,1164,1564,1808,408,1784] }
+            ]
+          },
+          {
+            "id": "eu-085", "country": "lithuania", "denomination": "0 евро · Каунас (сувенир)", "year": 2018,
+            "photos": [
+              { "file": "eu-030-a.jpg", "corners": [1844,1564,1840,336,2516,324,2500,1548] },
+              { "file": "eu-030-b.jpg", "corners": [296,1872,1440,1904,1428,2520,300,2464] }
             ]
           }
         ]
