@@ -1283,14 +1283,14 @@
         ],
         [
           {
-            "id": "world-037", "country": "ae", "denomination": "50 дирхамов", "year": null,
+            "id": "world-037", "country": "ae", "denomination": "50 дирхамов", "year": 2016,
             "photos": [
               { "file": "world-025.jpg", "corners": [210,800,1310,775,1325,1230,215,1255] },
               { "file": "world-026.jpg", "corners": [775,840,1760,830,1775,1255,780,1245] }
             ]
           },
           {
-            "id": "world-038", "country": "ae", "denomination": "5 дирхамов", "year": null,
+            "id": "world-038", "country": "ae", "denomination": "5 дирхамов", "year": 2016,
             "photos": [
               { "file": "world-025.jpg", "corners": [385,1410,1445,1405,1455,1850,380,1865] },
               { "file": "world-026.jpg", "corners": [680,1410,1620,1390,1635,1785,685,1795] }
@@ -1421,14 +1421,14 @@
         ],
         [
           {
-            "id": "world-055", "country": "mn", "denomination": "5 000 тугриков", "year": 1997,
+            "id": "world-055", "country": "mn", "denomination": "1 000 тугриков", "year": 1997,
             "photos": [
               { "file": "world-037.jpg", "corners": [250,580,1500,520,1535,1110,275,1155] },
               { "file": "world-038.jpg", "corners": [610,670,1740,645,1760,1180,620,1210] }
             ]
           },
           {
-            "id": "world-056", "country": "mn", "denomination": "1 000 тугриков", "year": 2003,
+            "id": "world-056", "country": "mn", "denomination": "500 тугриков", "year": 2003,
             "photos": [
               { "file": "world-037.jpg", "corners": [270,1275,1490,1235,1515,1830,285,1860] },
               { "file": "world-038.jpg", "corners": [670,1315,1770,1290,1790,1820,680,1840] }
