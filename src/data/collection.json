@@ -165,7 +165,45 @@
       "capital": "Берн",
       "coordinates": [7.4474, 46.948],
       "flag": "switzerland.svg"
-    }
+    },
+    "uz": {"name":"Узбекистан","capital":"Ташкент","coordinates":[69.21627,41.26465],"flag":"uz.svg","mapId":"860"},
+    "tj": {"name":"Таджикистан","capital":"Душанбе","coordinates":[68.787,38.5598],"flag":"tj.svg","mapId":"762"},
+    "am": {"name":"Армения","capital":"Ереван","coordinates":[44.51361,40.18111],"flag":"am.svg","mapId":"051"},
+    "ge": {"name":"Грузия","capital":"Тбилиси","coordinates":[44.83368,41.69411],"flag":"ge.svg","mapId":"268"},
+    "ir": {"name":"Иран","capital":"Тегеран","coordinates":[51.42151,35.69439],"flag":"ir.svg","mapId":"364"},
+    "dz": {"name":"Алжир","capital":"Алжир","coordinates":[3.08746,36.73225],"flag":"dz.svg","mapId":"012"},
+    "af": {"name":"Афганистан","capital":"Кабул","coordinates":[69.17233,34.52813],"flag":"af.svg","mapId":"004"},
+    "iq": {"name":"Ирак","capital":"Багдад","coordinates":[44.40088,33.34058],"flag":"iq.svg","mapId":"368"},
+    "tr": {"name":"Турция","capital":"Анкара","coordinates":[32.85427,39.91987],"flag":"tr.svg","mapId":"792"},
+    "il": {"name":"Израиль","capital":"Иерусалим","coordinates":[35.21633,31.76904],"flag":"il.svg","mapId":"376"},
+    "lb": {"name":"Ливан","capital":"Бейрут","coordinates":[35.50157,33.89332],"flag":"lb.svg","mapId":"422"},
+    "eg": {"name":"Египет","capital":"Каир","coordinates":[31.24967,30.06263],"flag":"eg.svg","mapId":"818"},
+    "qa": {"name":"Катар","capital":"Доха","coordinates":[51.53096,25.28545],"flag":"qa.svg","mapId":"634"},
+    "ci": {"name":"Кот-д’Ивуар","capital":"Ямусукро","coordinates":[-5.27674,6.82055],"flag":"ci.svg","mapId":"384"},
+    "cd": {"name":"ДР Конго","capital":"Киншаса","coordinates":[15.31357,-4.32758],"flag":"cd.svg","mapId":"180"},
+    "mw": {"name":"Малави","capital":"Лилонгве","coordinates":[33.78725,-13.96692],"flag":"mw.svg","mapId":"454"},
+    "ae": {"name":"ОАЭ","capital":"Абу-Даби","coordinates":[54.3773,24.4539],"flag":"ae.svg","mapId":"784"},
+    "za": {"name":"ЮАР","capital":"Претория","coordinates":[28.18783,-25.74486],"flag":"za.svg","mapId":"710"},
+    "lk": {"name":"Шри-Ланка","capital":"Шри-Джаяварденепура-Котте","coordinates":[79.9164,6.8941],"flag":"lk.svg","mapId":"144"},
+    "th": {"name":"Таиланд","capital":"Бангкок","coordinates":[100.50144,13.75398],"flag":"th.svg","mapId":"764"},
+    "mm": {"name":"Мьянма","capital":"Нейпьидо","coordinates":[96.1297,19.7633],"flag":"mm.svg","mapId":"104"},
+    "in": {"name":"Индия","capital":"Нью-Дели","coordinates":[77.22445,28.63576],"flag":"in.svg","mapId":"356"},
+    "la": {"name":"Лаос","capital":"Вьентьян","coordinates":[102.6,17.96667],"flag":"la.svg","mapId":"418"},
+    "kh": {"name":"Камбоджа","capital":"Пномпень","coordinates":[104.91601,11.56245],"flag":"kh.svg","mapId":"116"},
+    "vn": {"name":"Вьетнам","capital":"Ханой","coordinates":[105.84117,21.0245],"flag":"vn.svg","mapId":"704"},
+    "cn": {"name":"Китай","capital":"Пекин","coordinates":[116.39723,39.9075],"flag":"cn.svg","mapId":"156"},
+    "mn": {"name":"Монголия","capital":"Улан-Батор","coordinates":[106.9177,47.9185],"flag":"mn.svg","mapId":"496"},
+    "kp": {"name":"КНДР","capital":"Пхеньян","coordinates":[125.75432,39.03385],"flag":"kp.svg","mapId":"408"},
+    "au": {"name":"Австралия","capital":"Канберра","coordinates":[149.12807,-35.28346],"flag":"au.svg","mapId":"036"},
+    "id": {"name":"Индонезия","capital":"Джакарта","coordinates":[106.84513,-6.21462],"flag":"id.svg","mapId":"360"},
+    "sg": {"name":"Сингапур","capital":"Сингапур","coordinates":[103.85007,1.28967],"flag":"sg.svg","mapId":"702"},
+    "my": {"name":"Малайзия","capital":"Куала-Лумпур","coordinates":[101.68653,3.1412],"flag":"my.svg","mapId":"458"},
+    "ni": {"name":"Никарагуа","capital":"Манагуа","coordinates":[-86.2504,12.13282],"flag":"ni.svg","mapId":"558"},
+    "sr": {"name":"Суринам","capital":"Парамарибо","coordinates":[-55.16682,5.86638],"flag":"sr.svg","mapId":"740"},
+    "gy": {"name":"Гайана","capital":"Джорджтаун","coordinates":[-58.15527,6.80448],"flag":"gy.svg","mapId":"328"},
+    "ve": {"name":"Венесуэла","capital":"Каракас","coordinates":[-66.93333333,10.5],"flag":"ve.svg","mapId":"862"},
+    "br": {"name":"Бразилия","capital":"Бразилиа","coordinates":[-47.92972,-15.77972],"flag":"br.svg","mapId":"076"},
+    "ar": {"name":"Аргентина","capital":"Буэнос-Айрес","coordinates":[-58.37723,-34.61315],"flag":"ar.svg","mapId":"032"}
   },
   "albums": [
     {
@@ -964,6 +1002,695 @@
         ]
       ]
     },
-    { "id": "world", "name": "Остальной мир", "pages": [] }
+    {
+      "id": "world", "name": "Остальной мир",
+      "pages": [
+        [
+          {
+            "id": "world-001", "country": "uz", "denomination": "50 сум-купонов", "year": 1992,
+            "photos": [
+              { "file": "world-001.jpg", "corners": [195,505,1370,515,1365,1085,195,1080] },
+              { "file": "world-002.jpg", "corners": [445,1420,415,195,1010,185,1035,1410] }
+            ]
+          },
+          {
+            "id": "world-002", "country": "uz", "denomination": "5 сумов", "year": 1994,
+            "photos": [
+              { "file": "world-001.jpg", "corners": [230,1175,1385,1195,1375,1755,235,1730] },
+              { "file": "world-002.jpg", "corners": [1155,1430,1120,225,1705,210,1720,1410] }
+            ]
+          },
+          {
+            "id": "world-003", "country": "uz", "denomination": "1 сум-купон", "year": 1992,
+            "photos": [
+              { "file": "world-001.jpg", "corners": [220,1920,1185,1945,1170,2415,210,2405] },
+              { "file": "world-002.jpg", "corners": [1925,1220,1925,190,2440,175,2415,1205] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-004", "country": "uz", "denomination": "500 сумов", "year": 1999,
+            "photos": [
+              { "file": "world-003.jpg", "corners": [395,1725,400,455,1065,450,1075,1720] },
+              { "file": "world-004.jpg", "corners": [415,1465,395,175,1090,175,1105,1460] }
+            ]
+          },
+          {
+            "id": "world-005", "country": "uz", "denomination": "200 сумов", "year": 1997,
+            "photos": [
+              { "file": "world-003.jpg", "corners": [1160,1670,1140,405,1770,395,1800,1655] },
+              { "file": "world-004.jpg", "corners": [1175,1500,1175,230,1825,225,1815,1500] }
+            ]
+          },
+          {
+            "id": "world-006", "country": "uz", "denomination": "1 сум", "year": 1994,
+            "photos": [
+              { "file": "world-003.jpg", "corners": [1975,1695,1990,650,2510,660,2520,1705] },
+              { "file": "world-004.jpg", "corners": [2015,1245,2015,185,2555,170,2540,1230] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-007", "country": "tj", "denomination": "1 сомони", "year": 1999,
+            "photos": [
+              { "file": "world-005.jpg", "corners": [345,1410,345,150,935,165,930,1410] },
+              { "file": "world-006.jpg", "corners": [295,640,1420,580,1445,1110,325,1155] }
+            ]
+          },
+          {
+            "id": "world-008", "country": "am", "denomination": "25 драмов", "year": 1993,
+            "photos": [
+              { "file": "world-005.jpg", "corners": [1130,1305,1110,155,1680,140,1695,1295] },
+              { "file": "world-006.jpg", "corners": [330,1310,1355,1285,1370,1795,345,1810] }
+            ]
+          },
+          {
+            "id": "world-009", "country": "ge", "denomination": "5 лари", "year": 2013,
+            "photos": [
+              { "file": "world-005.jpg", "corners": [1890,1240,1885,185,2440,175,2440,1235] },
+              { "file": "world-006.jpg", "corners": [390,1980,1320,1975,1335,2480,400,2465] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-010", "country": "ir", "denomination": "10 000 риалов", "year": null,
+            "photos": [
+              { "file": "world-008.jpg", "corners": [455,450,1815,325,1865,980,485,1080] },
+              { "file": "world-007.jpg", "corners": [335,500,1665,485,1670,1125,340,1135] }
+            ]
+          },
+          {
+            "id": "world-011", "country": "ir", "denomination": "1 000 риалов", "year": null,
+            "photos": [
+              { "file": "world-008.jpg", "corners": [515,1165,1750,1100,1795,1730,520,1765] },
+              { "file": "world-007.jpg", "corners": [450,1205,1650,1185,1680,1780,455,1820] }
+            ]
+          },
+          {
+            "id": "world-012", "country": "ir", "denomination": "200 риалов", "year": null,
+            "photos": [
+              { "file": "world-008.jpg", "corners": [590,1905,1775,1875,1815,2495,625,2485] },
+              { "file": "world-007.jpg", "corners": [490,1955,1615,1950,1615,2530,490,2530] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-013", "country": "dz", "denomination": "200 динаров", "year": 1983,
+            "photos": [
+              { "file": "world-009.jpg", "corners": [210,530,1525,520,1535,1130,200,1130] },
+              { "file": "world-010.jpg", "corners": [555,1425,515,140,1110,120,1145,1410] }
+            ]
+          },
+          {
+            "id": "world-014", "country": "af", "denomination": "100 афгани", "year": 1991,
+            "photos": [
+              { "file": "world-009.jpg", "corners": [235,1250,1385,1290,1375,1800,220,1775] },
+              { "file": "world-010.jpg", "corners": [1300,1260,1230,150,1735,125,1780,1235] }
+            ]
+          },
+          {
+            "id": "world-015", "country": "iq", "denomination": "50 динаров", "year": 2003,
+            "photos": [
+              { "file": "world-010.jpg", "corners": [1910,1185,1905,175,2415,160,2430,1180] },
+              { "file": "world-009.jpg", "corners": [280,1940,1325,1945,1320,2475,275,2470] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-016", "country": "tr", "denomination": "1 000 000 лир", "year": null,
+            "photos": [
+              { "file": "world-011.jpg", "corners": [205,590,1460,545,1470,1145,215,1175] },
+              { "file": "world-012.jpg", "corners": [485,600,1730,595,1735,1185,490,1190] }
+            ]
+          },
+          {
+            "id": "world-017", "country": "tr", "denomination": "500 000 лир", "year": null,
+            "photos": [
+              { "file": "world-011.jpg", "corners": [220,1240,1465,1200,1485,1795,230,1825] },
+              { "file": "world-012.jpg", "corners": [490,1245,1730,1255,1730,1855,485,1825] }
+            ]
+          },
+          {
+            "id": "world-018", "country": "tr", "denomination": "100 000 лир", "year": null,
+            "photos": [
+              { "file": "world-011.jpg", "corners": [155,1885,1385,1875,1385,2445,165,2460] },
+              { "file": "world-012.jpg", "corners": [585,1900,1830,1915,1835,2515,595,2465] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-019", "country": "tr", "denomination": "50 000 лир", "year": null,
+            "photos": [
+              { "file": "world-013.jpg", "corners": [125,525,1395,510,1400,1145,120,1150] },
+              { "file": "world-014.jpg", "corners": [640,605,1775,590,1785,1150,650,1170] }
+            ]
+          },
+          {
+            "id": "world-020", "country": "tr", "denomination": "1 000 лир", "year": null,
+            "photos": [
+              { "file": "world-013.jpg", "corners": [135,1250,1300,1250,1305,1845,140,1845] },
+              { "file": "world-014.jpg", "corners": [735,1265,1780,1240,1790,1775,745,1780] }
+            ]
+          },
+          {
+            "id": "world-021", "country": "tr", "denomination": "5 лир", "year": null,
+            "photos": [
+              { "file": "world-013.jpg", "corners": [200,2015,1285,2010,1285,2515,210,2535] },
+              { "file": "world-014.jpg", "corners": [770,1935,1745,1935,1745,2415,775,2385] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-022", "country": "il", "denomination": "20 новых шекелей", "year": 2001,
+            "photos": [
+              { "file": "world-015.jpg", "corners": [1160,670,1165,1210,115,1210,115,675] },
+              { "file": "world-016.jpg", "corners": [1250,1335,1255,1850,255,1855,255,1345] }
+            ]
+          },
+          {
+            "id": "world-023", "country": "lb", "denomination": "10 фунтов", "year": 1986,
+            "photos": [
+              { "file": "world-016.jpg", "corners": [1320,1240,285,1250,270,735,1320,730] },
+              { "file": "world-015.jpg", "corners": [145,1310,1240,1310,1250,1850,150,1845] }
+            ]
+          },
+          {
+            "id": "world-024", "country": "lb", "denomination": "1 000 фунтов", "year": null,
+            "photos": [
+              { "file": "world-016.jpg", "corners": [1290,570,450,575,450,135,1285,140] },
+              { "file": "world-015.jpg", "corners": [350,2010,1220,2035,1215,2480,345,2465] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-025", "country": "eg", "denomination": "25 пиастров", "year": 2002,
+            "photos": [
+              { "file": "world-018.jpg", "corners": [805,630,1735,665,1725,1160,800,1145] },
+              { "file": "world-017.jpg", "corners": [145,740,1055,710,1075,1205,145,1235] }
+            ]
+          },
+          {
+            "id": "world-026", "country": "eg", "denomination": "1 фунт", "year": 2005,
+            "photos": [
+              { "file": "world-018.jpg", "corners": [705,1235,1720,1250,1710,1755,700,1735] },
+              { "file": "world-017.jpg", "corners": [145,1325,1165,1290,1185,1810,155,1840] }
+            ]
+          },
+          {
+            "id": "world-027", "country": "qa", "denomination": "1 риал", "year": null,
+            "photos": [
+              { "file": "world-018.jpg", "corners": [715,1860,1680,1890,1660,2355,705,2315] },
+              { "file": "world-017.jpg", "corners": [190,1980,1175,1945,1200,2440,200,2475] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-028", "country": "eg", "denomination": "10 пиастров", "year": null,
+            "photos": [
+              { "file": "world-020.jpg", "corners": [705,770,1545,730,1560,1175,720,1205] },
+              { "file": "world-019.jpg", "corners": [250,835,1095,830,1100,1265,250,1280] }
+            ]
+          },
+          {
+            "id": "world-029", "country": "eg", "denomination": "5 пиастров", "year": null,
+            "photos": [
+              { "file": "world-019.jpg", "corners": [105,1485,805,1470,810,1890,110,1915] },
+              { "file": "world-020.jpg", "corners": [1020,1385,1720,1380,1730,1810,1030,1795] }
+            ]
+          },
+          {
+            "id": "world-030", "country": "eg", "denomination": "5 пиастров", "year": null,
+            "photos": [
+              { "file": "world-019.jpg", "corners": [240,2075,930,2070,935,2500,245,2515] },
+              { "file": "world-020.jpg", "corners": [925,1965,1615,1980,1625,2415,930,2380] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-031", "country": "eg", "denomination": "50 фунтов", "year": 2019,
+            "photos": [
+              { "file": "world-022.jpg", "corners": [645,755,1795,745,1805,1250,650,1245] },
+              { "file": "world-021.jpg", "corners": [200,825,1300,800,1315,1275,210,1305] }
+            ]
+          },
+          {
+            "id": "world-032", "country": "eg", "denomination": "10 фунтов", "year": 2018,
+            "photos": [
+              { "file": "world-022.jpg", "corners": [705,1350,1785,1360,1790,1875,700,1845] },
+              { "file": "world-021.jpg", "corners": [220,1395,1270,1385,1285,1880,225,1895] }
+            ]
+          },
+          {
+            "id": "world-033", "country": "eg", "denomination": "50 пиастров", "year": null,
+            "photos": [
+              { "file": "world-022.jpg", "corners": [850,1950,1835,1980,1835,2490,840,2435] },
+              { "file": "world-021.jpg", "corners": [195,1995,1145,1990,1150,2490,195,2500] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-034", "country": "ci", "denomination": "500 франков КФА", "year": 2012, "description": "Западноафриканский франк КФА. Буква A в конце серийного номера обозначает Кот-д’Ивуар. На обороте изображены бегемоты.",
+            "photos": [
+              { "file": "world-024.jpg", "corners": [815,705,1715,680,1730,1155,825,1180] },
+              { "file": "world-023.jpg", "corners": [1275,1715,845,1715,825,920,1250,900] }
+            ]
+          },
+          {
+            "id": "world-035", "country": "cd", "denomination": "1 сантим", "year": 1997,
+            "photos": [
+              { "file": "world-023.jpg", "corners": [1365,1730,1350,865,1860,860,1870,1730] },
+              { "file": "world-024.jpg", "corners": [795,1290,1755,1255,1780,1820,810,1835] }
+            ]
+          },
+          {
+            "id": "world-036", "country": "mw", "denomination": "50 квач", "year": 2011,
+            "photos": [
+              { "file": "world-023.jpg", "corners": [1955,1600,1935,555,2455,545,2490,1590] },
+              { "file": "world-024.jpg", "corners": [500,1925,1640,1935,1655,2515,515,2485] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-037", "country": "ae", "denomination": "50 дирхамов", "year": null,
+            "photos": [
+              { "file": "world-025.jpg", "corners": [210,800,1310,775,1325,1230,215,1255] },
+              { "file": "world-026.jpg", "corners": [775,840,1760,830,1775,1255,780,1245] }
+            ]
+          },
+          {
+            "id": "world-038", "country": "ae", "denomination": "5 дирхамов", "year": null,
+            "photos": [
+              { "file": "world-025.jpg", "corners": [385,1410,1445,1405,1455,1850,380,1865] },
+              { "file": "world-026.jpg", "corners": [680,1410,1620,1390,1635,1785,685,1795] }
+            ]
+          },
+          {
+            "id": "world-039", "country": "za", "denomination": "10 рандов", "year": null,
+            "photos": [
+              { "file": "world-025.jpg", "corners": [370,1965,1330,1965,1350,2495,365,2510] },
+              { "file": "world-026.jpg", "corners": [790,1885,1655,1890,1665,2360,805,2350] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-040", "country": "lk", "denomination": "1 000 рупий", "year": 2020,
+            "photos": [
+              { "file": "world-028.jpg", "corners": [775,1370,750,325,1225,310,1255,1350] },
+              { "file": "world-027.jpg", "corners": [825,505,1285,500,1265,1550,800,1540] }
+            ]
+          },
+          {
+            "id": "world-041", "country": "lk", "denomination": "50 рупий", "year": 2010,
+            "photos": [
+              { "file": "world-028.jpg", "corners": [1350,1200,1335,275,1810,265,1820,1195] },
+              { "file": "world-027.jpg", "corners": [1380,655,1850,645,1860,1550,1385,1545] }
+            ]
+          },
+          {
+            "id": "world-042", "country": "lk", "denomination": "20 рупий", "year": 2010,
+            "photos": [
+              { "file": "world-028.jpg", "corners": [1945,1125,1930,200,2415,180,2420,1095] },
+              { "file": "world-027.jpg", "corners": [2005,720,2485,735,2470,1665,1980,1650] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-043", "country": "th", "denomination": "20 батов", "year": null,
+            "photos": [
+              { "file": "world-029.jpg", "corners": [400,740,1360,690,1385,1180,415,1235] },
+              { "file": "world-030.jpg", "corners": [625,1320,660,295,1190,310,1160,1335] }
+            ]
+          },
+          {
+            "id": "world-044", "country": "mm", "denomination": "1 кьят", "year": 1990,
+            "photos": [
+              { "file": "world-029.jpg", "corners": [350,1385,1270,1345,1300,1790,355,1835] },
+              { "file": "world-030.jpg", "corners": [1320,1195,1350,235,1815,245,1770,1215] }
+            ]
+          },
+          {
+            "id": "world-045", "country": "in", "denomination": "10 рупий", "year": null,
+            "photos": [
+              { "file": "world-029.jpg", "corners": [235,1945,1230,1960,1225,2420,225,2415] },
+              { "file": "world-030.jpg", "corners": [1935,1135,1935,115,2405,105,2390,1125] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-046", "country": "la", "denomination": "500 кипов", "year": 1988,
+            "photos": [
+              { "file": "world-031.jpg", "corners": [230,860,1210,835,1225,1275,230,1290] },
+              { "file": "world-032.jpg", "corners": [660,785,1705,780,1710,1250,655,1250] }
+            ]
+          },
+          {
+            "id": "world-047", "country": "kh", "denomination": "100 риелей", "year": null,
+            "photos": [
+              { "file": "world-031.jpg", "corners": [180,1330,1340,1310,1355,1845,170,1845] },
+              { "file": "world-032.jpg", "corners": [540,1290,1770,1285,1785,1845,540,1830] }
+            ]
+          },
+          {
+            "id": "world-048", "country": "kh", "denomination": "50 риелей", "year": null,
+            "photos": [
+              { "file": "world-031.jpg", "corners": [190,1895,1300,1920,1295,2435,175,2415] },
+              { "file": "world-032.jpg", "corners": [590,1910,1760,1905,1785,2460,600,2430] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-049", "country": "vn", "denomination": "5 000 донгов", "year": 1991,
+            "photos": [
+              { "file": "world-033.jpg", "corners": [165,715,1165,685,1180,1165,170,1195] },
+              { "file": "world-034.jpg", "corners": [740,745,1765,720,1785,1210,750,1225] }
+            ]
+          },
+          {
+            "id": "world-050", "country": "vn", "denomination": "2 000 донгов", "year": 1988,
+            "photos": [
+              { "file": "world-033.jpg", "corners": [350,1335,1360,1310,1380,1805,355,1820] },
+              { "file": "world-034.jpg", "corners": [585,1370,1595,1365,1610,1870,585,1850] }
+            ]
+          },
+          {
+            "id": "world-051", "country": "vn", "denomination": "200 донгов", "year": 1987,
+            "photos": [
+              { "file": "world-033.jpg", "corners": [235,1970,1230,1945,1245,2450,245,2465] },
+              { "file": "world-034.jpg", "corners": [740,1990,1745,2025,1750,2545,740,2485] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-052", "country": "cn", "denomination": "10 юаней", "year": 1999,
+            "photos": [
+              { "file": "world-035.jpg", "corners": [310,655,1385,635,1395,1165,305,1190] },
+              { "file": "world-036.jpg", "corners": [530,510,1680,485,1710,1055,540,1080] }
+            ]
+          },
+          {
+            "id": "world-053", "country": "cn", "denomination": "1 юань", "year": 1999,
+            "photos": [
+              { "file": "world-035.jpg", "corners": [390,1345,1390,1295,1425,1820,400,1850] },
+              { "file": "world-036.jpg", "corners": [555,1250,1615,1240,1630,1770,555,1765] }
+            ]
+          },
+          {
+            "id": "world-054", "country": "cn", "denomination": "1 цзяо", "year": 1980,
+            "photos": [
+              { "file": "world-035.jpg", "corners": [515,2070,1395,2080,1395,2475,515,2475] },
+              { "file": "world-036.jpg", "corners": [590,2020,1510,2010,1535,2450,600,2435] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-055", "country": "mn", "denomination": "5 000 тугриков", "year": 1997,
+            "photos": [
+              { "file": "world-037.jpg", "corners": [250,580,1500,520,1535,1110,275,1155] },
+              { "file": "world-038.jpg", "corners": [610,670,1740,645,1760,1180,620,1210] }
+            ]
+          },
+          {
+            "id": "world-056", "country": "mn", "denomination": "1 000 тугриков", "year": 2003,
+            "photos": [
+              { "file": "world-037.jpg", "corners": [270,1275,1490,1235,1515,1830,285,1860] },
+              { "file": "world-038.jpg", "corners": [670,1315,1770,1290,1790,1820,680,1840] }
+            ]
+          },
+          {
+            "id": "world-057", "country": "mn", "denomination": "100 тугриков", "year": 2000,
+            "photos": [
+              { "file": "world-037.jpg", "corners": [290,1965,1480,1970,1485,2550,285,2545] },
+              { "file": "world-038.jpg", "corners": [720,1955,1795,1925,1820,2445,745,2460] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-058", "country": "mn", "denomination": "20 тугриков", "year": 2007,
+            "photos": [
+              { "file": "world-039.jpg", "corners": [480,460,1715,465,1710,1065,480,1065] },
+              { "file": "world-040.jpg", "corners": [965,420,2130,435,2130,1005,965,1005] }
+            ]
+          },
+          {
+            "id": "world-059", "country": "kp", "denomination": "5 000 вон", "year": 2008,
+            "photos": [
+              { "file": "world-039.jpg", "corners": [330,1165,1795,1160,1795,1865,340,1865] },
+              { "file": "world-040.jpg", "corners": [880,1090,2270,1100,2275,1770,880,1760] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-060", "country": "mn", "denomination": "10 тугриков", "year": 1981,
+            "photos": [
+              { "file": "world-041.jpg", "corners": [555,1690,535,600,1050,595,1065,1685] },
+              { "file": "world-042.jpg", "corners": [700,675,1745,635,1770,1125,720,1165] }
+            ]
+          },
+          {
+            "id": "world-061", "country": "mn", "denomination": "5 тугриков", "year": 1981,
+            "photos": [
+              { "file": "world-041.jpg", "corners": [1210,1630,1225,585,1745,590,1720,1635] },
+              { "file": "world-042.jpg", "corners": [715,1325,1725,1265,1760,1770,745,1820] }
+            ]
+          },
+          {
+            "id": "world-062", "country": "mn", "denomination": "3 тугрика", "year": 1983,
+            "photos": [
+              { "file": "world-041.jpg", "corners": [1935,1550,1935,510,2430,510,2430,1545] },
+              { "file": "world-042.jpg", "corners": [680,2005,1695,2000,1715,2505,695,2485] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-063", "country": "mn", "denomination": "1 тугрик", "year": 1983, "pockets": 3,
+            "photos": [
+              { "file": "world-044.jpg", "corners": [310,460,2050,490,2040,1320,300,1285] },
+              { "file": "world-043.jpg", "corners": [170,560,2290,565,2300,1565,160,1585] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-064", "country": "mm", "denomination": "10 рупий", "year": null, "issuer": "Бирма под японской оккупацией", "description": "Японское правительство выпустило эти рупии для обращения в Бирме во время Второй мировой войны. На лицевой стороне изображена пагода.",
+            "photos": [
+              { "file": "world-045.jpg", "corners": [345,300,1740,310,1740,970,325,960] },
+              { "file": "world-046.jpg", "corners": [200,480,1510,450,1530,1080,200,1100] }
+            ]
+          },
+          {
+            "id": "world-065", "country": "au", "denomination": "10 долларов", "year": 2017,
+            "photos": [
+              { "file": "world-046.jpg", "corners": [350,1240,1490,1250,1490,1800,350,1775] },
+              { "file": "world-045.jpg", "corners": [365,1135,1590,1125,1600,1715,360,1715] }
+            ]
+          },
+          {
+            "id": "world-066", "country": "id", "denomination": "10 сенов", "year": 1964,
+            "photos": [
+              { "file": "world-045.jpg", "corners": [525,2000,1460,2000,1470,2485,525,2480] },
+              { "file": "world-046.jpg", "corners": [475,2030,1335,2070,1325,2510,475,2455] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-067", "country": "id", "denomination": "2 000 рупий", "year": 2011,
+            "photos": [
+              { "file": "world-047.jpg", "corners": [265,635,1385,630,1390,1135,265,1145] },
+              { "file": "world-048.jpg", "corners": [475,685,1595,640,1610,1160,485,1185] }
+            ]
+          },
+          {
+            "id": "world-068", "country": "id", "denomination": "2 000 рупий", "year": null,
+            "photos": [
+              { "file": "world-047.jpg", "corners": [230,1255,1350,1275,1355,1795,220,1775] },
+              { "file": "world-048.jpg", "corners": [530,1320,1650,1285,1670,1820,535,1825] }
+            ]
+          },
+          {
+            "id": "world-069", "country": "id", "denomination": "1 000 рупий", "year": 2011,
+            "photos": [
+              { "file": "world-047.jpg", "corners": [295,1940,1390,1930,1395,2450,285,2465] },
+              { "file": "world-048.jpg", "corners": [510,1950,1585,1985,1590,2520,515,2445] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-070", "country": "sg", "denomination": "10 долларов", "year": null,
+            "photos": [
+              { "file": "world-049.jpg", "corners": [365,640,1470,635,1475,1170,365,1180] },
+              { "file": "world-050.jpg", "corners": [1915,490,1930,1610,1380,1620,1370,495] }
+            ]
+          },
+          {
+            "id": "world-071", "country": "my", "denomination": "1 ринггит", "year": null,
+            "photos": [
+              { "file": "world-049.jpg", "corners": [540,1300,1450,1315,1455,1825,535,1820] },
+              { "file": "world-050.jpg", "corners": [1230,515,1255,1480,730,1500,710,540] }
+            ]
+          },
+          {
+            "id": "world-072", "country": "my", "denomination": "1 ринггит", "year": null,
+            "photos": [
+              { "file": "world-049.jpg", "corners": [395,1980,1330,1980,1330,2490,385,2495] },
+              { "file": "world-050.jpg", "corners": [570,660,555,1615,40,1620,75,665] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-073", "country": "ni", "denomination": "5 кордоб", "year": 2020, "description": "Памятная банкнота к 60-летию Центрального банка Никарагуа.",
+            "photos": [
+              { "file": "world-051.jpg", "corners": [525,310,1790,310,1805,1020,530,1030] },
+              { "file": "world-052.jpg", "corners": [885,235,2200,230,2205,950,890,955] }
+            ]
+          },
+          {
+            "id": "world-074", "country": "ni", "denomination": "1 сентаво", "year": 1991,
+            "photos": [
+              { "file": "world-052.jpg", "corners": [900,1250,2165,1245,2175,1815,905,1795] },
+              { "file": "world-051.jpg", "corners": [575,1330,1850,1310,1860,1875,590,1890] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-075", "country": "sr", "denomination": "10 гульденов", "year": 2000,
+            "photos": [
+              { "file": "world-054.jpg", "corners": [660,775,1685,735,1715,1250,685,1290] },
+              { "file": "world-053.jpg", "corners": [2010,115,2025,1250,1455,1245,1450,110] }
+            ]
+          },
+          {
+            "id": "world-076", "country": "sr", "denomination": "5 гульденов", "year": 2000,
+            "photos": [
+              { "file": "world-054.jpg", "corners": [595,1355,1620,1350,1635,1890,590,1870] },
+              { "file": "world-053.jpg", "corners": [1345,220,1375,1345,800,1365,780,240] }
+            ]
+          },
+          {
+            "id": "world-077", "country": "gy", "denomination": "10 долларов", "year": null,
+            "photos": [
+              { "file": "world-053.jpg", "corners": [640,180,640,1430,115,1430,120,180] },
+              { "file": "world-054.jpg", "corners": [540,2010,1700,2030,1715,2535,550,2485] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-078", "country": "ve", "denomination": "10 000 боливаров", "year": 2017,
+            "photos": [
+              { "file": "world-055.jpg", "corners": [1380,265,1865,265,1915,1380,1410,1395] },
+              { "file": "world-056.jpg", "corners": [360,590,1630,560,1645,1125,365,1145] }
+            ]
+          },
+          {
+            "id": "world-079", "country": "ve", "denomination": "5 000 боливаров", "year": 2017,
+            "photos": [
+              { "file": "world-055.jpg", "corners": [820,245,1325,260,1320,1380,810,1395] },
+              { "file": "world-056.jpg", "corners": [380,1250,1660,1190,1700,1770,410,1815] }
+            ]
+          },
+          {
+            "id": "world-080", "country": "ve", "denomination": "1 000 боливаров", "year": 2017,
+            "photos": [
+              { "file": "world-055.jpg", "corners": [145,330,665,315,690,1460,175,1480] },
+              { "file": "world-056.jpg", "corners": [345,1940,1625,1950,1630,2515,355,2485] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-081", "country": "ve", "denomination": "500 боливаров", "year": 2018, "description": "На лицевой стороне изображён Симон Боливар, на обороте — птица на ветке.",
+            "photos": [
+              { "file": "world-057.jpg", "corners": [1400,240,1915,240,1945,1360,1435,1375] },
+              { "file": "world-058.jpg", "corners": [365,670,1620,605,1650,1160,395,1220] }
+            ]
+          },
+          {
+            "id": "world-082", "country": "ve", "denomination": "500 боливаров", "year": 2017, "description": "На лицевой стороне изображён Франсиско де Миранда, на обороте — речные дельфины.",
+            "photos": [
+              { "file": "world-057.jpg", "corners": [775,260,1285,245,1350,1400,825,1425] },
+              { "file": "world-058.jpg", "corners": [390,1320,1660,1290,1670,1865,405,1865] }
+            ]
+          },
+          {
+            "id": "world-083", "country": "ve", "denomination": "5 боливаров", "year": 2007,
+            "photos": [
+              { "file": "world-057.jpg", "corners": [145,225,660,195,720,1350,185,1385] },
+              { "file": "world-058.jpg", "corners": [485,2010,1740,2000,1755,2560,505,2540] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-084", "country": "ve", "denomination": "100 боливаров", "year": 2011,
+            "photos": [
+              { "file": "world-059.jpg", "corners": [1375,310,1880,310,1910,1465,1395,1475] },
+              { "file": "world-060.jpg", "corners": [365,465,1745,350,1790,980,405,1070] }
+            ]
+          },
+          {
+            "id": "world-085", "country": "ve", "denomination": "2 боливара", "year": 2018,
+            "photos": [
+              { "file": "world-059.jpg", "corners": [745,360,1265,355,1285,1530,755,1550] },
+              { "file": "world-060.jpg", "corners": [390,1185,1580,1125,1605,1720,420,1760] }
+            ]
+          },
+          {
+            "id": "world-086", "country": "ve", "denomination": "5 боливаров", "year": 1989,
+            "photos": [
+              { "file": "world-059.jpg", "corners": [610,295,640,1480,115,1490,90,310] },
+              { "file": "world-060.jpg", "corners": [510,1880,1840,1880,1850,2460,545,2415] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "world-087", "country": "br", "denomination": "200 крузейро", "year": 1990,
+            "photos": [
+              { "file": "world-061.jpg", "corners": [2065,120,2090,1315,1525,1320,1525,120] },
+              { "file": "world-062.jpg", "corners": [405,660,1525,580,1565,1090,435,1170] }
+            ]
+          },
+          {
+            "id": "world-088", "country": "ar", "denomination": "500 песо", "year": 2016, "description": "На лицевой стороне изображён ягуар, на оборотной — его детёныш и карта Аргентины.",
+            "photos": [
+              { "file": "world-061.jpg", "corners": [805,100,1345,80,1390,1400,830,1415] },
+              { "file": "world-062.jpg", "corners": [375,1295,1625,1265,1640,1805,385,1810] }
+            ]
+          },
+          {
+            "id": "world-089", "country": "ar", "denomination": "2 песо", "year": null,
+            "photos": [
+              { "file": "world-061.jpg", "corners": [670,125,655,1425,100,1425,130,130] },
+              { "file": "world-062.jpg", "corners": [380,1965,1625,1945,1650,2480,410,2490] }
+            ]
+          }
+        ]
+      ]
+    }
   ]
 }
