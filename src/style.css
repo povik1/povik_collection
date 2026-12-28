@@ -759,7 +759,11 @@ input[type='search']::-webkit-search-cancel-button {
   stroke-width: 2.2px;
   cursor: pointer;
   pointer-events: visiblePainted;
+  -webkit-tap-highlight-color: transparent;
 }
+/* A browser focus ring wraps the SVG bounding box. Follow the border instead. */
+.territory:focus { outline: none; }
+.world .territory:focus-visible { stroke: #fff59b; stroke-width: 3px; }
 .grabbing .territory { cursor: grabbing; }
 .chosen { fill: #ffe58c; stroke: #ffcf10; stroke-width: 3px; }
 .region-panel {
