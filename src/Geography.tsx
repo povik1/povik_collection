@@ -1,176 +1,158 @@
-import { useLayoutEffect, useState, useRef } from 'react'
+import { useLayoutEffect, useRef, useState, type PointerEvent } from 'react'
 import { geoNaturalEarth1, geoPath } from 'd3-geo'
 import { feature } from 'topojson-client'
 import type { GeometryCollection, Topology } from 'topojson-specification'
 import atlas from 'world-atlas/countries-50m.json'
-import { Plus, Minus, Scan, X } from 'lucide-react'
-import { bills, countries, flagUrl, notes, represented, states } from './catalog'
-import { placeFlags } from './camera'
+import { Plus, Minus, X, Globe2 } from 'lucide-react'
+import { bills, countries, notes, states } from './catalog'
 import { worldBorders } from './borders'
+import { regionCatalog, type Region } from './regions'
 import { usePanZoom } from './usePanZoom'
 import { Grid, Tool, type OpenNote } from './Controls'
 
-const width = 1100,
-  height = 540
+const width = 1100, height = 540
 const data = atlas as unknown as Topology<{ countries: GeometryCollection }>
 const land = feature(data, worldBorders(data))
-const projection = geoNaturalEarth1().fitExtent(
-  [
-    [12, 14],
-    [width - 12, height - 12],
-  ],
-  land,
-)
+const projection = geoNaturalEarth1().fitExtent([[12,14],[width-12,height-12]],land)
 const draw = geoPath(projection)
 const outlines = draw(land) ?? ''
+const regions = regionCatalog(land.features, countries, notes).map(region => ({
+  ...region, path: draw(land.features.find(f => f.id === region.id)!) ?? '',
+}))
+const scaleFor = (w: number, h: number) => Math.min(w / width, h / height)
+function europe(w: number, h: number) {
+  const [x,y] = projection([17, 49.7])!
+  const [west] = projection([-9, 40])!
+  const [,north] = projection([17, 65])!
+  const scale = Math.min(w / (2 * (x-west)), h / (2 * (y-north)))
+  return { k: scale / scaleFor(w,h), x: (width/2-x) * scale, y: (height/2-y) * scale }
+}
+
+function CatalogPanel({ region, open, close }: { region: Region; open: OpenNote; close: () => void }) {
+  const dialog = useRef<HTMLDialogElement>(null)
+  useLayoutEffect(() => {
+    const el = dialog.current!
+    el.showModal()
+    return () => {
+      el.close()
+    }
+  }, [])
+  return (
+    <dialog className="region-panel" ref={dialog} aria-labelledby="region-title"
+      onCancel={e => { e.preventDefault(); close() }}
+      onClick={e => {
+        if (e.target === e.currentTarget && e.clientX < e.currentTarget.getBoundingClientRect().left) close()
+      }}>
+      <header>
+        <div>
+          <h2 id="region-title">{region.name}</h2>
+          <p>{region.notes.length} {bills(region.notes.length)}</p>
+        </div>
+        <Tool label="Закрыть каталог" className="round" onClick={close}><X /></Tool>
+      </header>
+      {region.issuers.map(group => (
+        <section key={group.name} aria-label={group.name}>
+          {(region.issuers.length > 1 || group.name !== region.name) &&
+            <h3>{group.name} <span>{group.notes.length}</span></h3>}
+          <Grid list={group.notes} order={region.notes} open={open} />
+        </section>
+      ))}
+    </dialog>
+  )
+}
 
 export default function Geography({ open }: { open: OpenNote }) {
-  const [code, select] = useState<string>('')
-  const [box, resize] = useState([0, 0])
-  const { view, ref, zoom, handlers, dragging, reset } = usePanZoom(16, true)
-  const results = useRef<HTMLDivElement>(null)
+  const [selected, select] = useState<typeof regions[number]>()
+  const [[w,h], resize] = useState([0,0])
+  const { view, ref, zoom, center, handlers, dragging, reset } = usePanZoom(24, true)
+  const scale = scaleFor(w,h) * view.k
   useLayoutEffect(() => {
-    const obs = new ResizeObserver(([r]) => resize([r.contentRect.width, r.contentRect.height]))
+    const obs = new ResizeObserver(([r]) => {
+      const { width, height } = r.contentRect
+      if (!width || !height) return
+      resize([width,height])
+      center(europe(width,height))
+    })
     obs.observe(ref.current!)
     return () => obs.disconnect()
   }, [ref])
-  const [w, h] = box,
-    scale = Math.min(w / width, h / height) * view.k
-  const pins = represented
-    .map((key) => {
-      const place = countries[key]
-      const coords = place.modernCapital?.coordinates ?? place.coordinates
-      const [x, y] = projection([coords[0], coords[1]])!
-      return {
-        x: (x - width / 2) * scale + w / 2 + view.x,
-        y: (y - height / 2) * scale + h / 2 + view.y,
-        code: key,
-        historical: place.historical,
-      }
-    })
-    .filter((p) => p.x >= 0 && p.y >= 0 && p.x <= w && p.y <= h)
-  const markers = placeFlags(pins, w, h)
-  function stepZoom(k: number) {
-    const selected = pins.filter((p) => p.code === code)
-    const focus = selected.length ? selected : pins
-    if (!focus.length) {
-      zoom(k)
-      return
-    }
-    const x = focus.reduce((s, p) => s + p.x, 0) / focus.length - w / 2
-    const y = focus.reduce((s, p) => s + p.y, 0) / focus.length - h / 2
-    zoom(k, { x, y })
+
+  // The pan handler captures pointers on the map, so remember the shape
+  // under the initial press. Wait for the click after touch-up so the same
+  // tap cannot also dismiss the new dialog. Ignore drags and pinch gestures.
+  const press = useRef<{ id: number; x: number; y: number; region: typeof regions[number] } | null>(null)
+  function start(e: PointerEvent<HTMLDivElement>) {
+    const id = (e.target as Element).getAttribute('data-region')
+    const region = regions.find(r => r.id === id)
+    press.current = e.isPrimary && e.button === 0 && region
+      ? { id: e.pointerId, x: e.clientX, y: e.clientY, region } : null
   }
-  const list = notes.filter((n) => n.country === code)
-  function show(key: string) {
-    select(key)
-    if (key)
-      requestAnimationFrame(() => {
-        const el = results.current
-        if (el && el.getBoundingClientRect().top > window.innerHeight - 260)
-          el.scrollIntoView({
-            behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
-            block: 'start',
-          })
-      })
+  function check(e: PointerEvent<HTMLDivElement>) {
+    const p = press.current
+    if (p && (p.id !== e.pointerId || Math.hypot(p.x-e.clientX, p.y-e.clientY) > 6)) press.current = null
   }
   return (
     <>
       <div className="section-heading map-title">
         <h1>География коллекции</h1>
-        <span>
-          {represented.length} {states(represented.length)}
-        </span>
+        <span>{regions.length} {states(regions.length)}</span>
       </div>
       <div className="map-card">
-        <div
-          className={'map-area' + (dragging ? ' grabbing' : view.k > 1 ? ' draggable' : '')}
-          ref={ref}
-          {...handlers}
-          role="group"
-          aria-label="Карта мира с метками столиц"
+        <div className="map-bar">
+          <span>Нажмите на страну с жёлтой границей</span>
+          <div>
+            <button onClick={() => center(europe(w,h))}>Европа</button>
+            <button onClick={reset} aria-label="Показать весь мир"><Globe2 size={17} />Весь мир</button>
+          </div>
+        </div>
+        <div className={'map-area' + (dragging ? ' grabbing' : view.k > 1 ? ' draggable' : '')}
+          ref={ref} {...handlers} role="group" aria-label="Карта стран коллекции"
+          onPointerDownCapture={start}
+          onPointerMoveCapture={check}
+          onPointerCancelCapture={() => { press.current = null }}
+          onPointerUpCapture={check}
+          onClick={e => {
+            if (!e.detail) return
+            const p = press.current
+            press.current = null
+            if (p) select(p.region)
+          }}
         >
-          <svg className="world" width="100%" height="100%" aria-hidden="true">
-            <g
-              transform={
-                'translate(' +
-                (w / 2 + view.x) +
-                ' ' +
-                (h / 2 + view.y) +
-                ') scale(' +
-                scale +
-                ') translate(-550 -270)'
-              }
-            >
-              <path
-                d={outlines}
-                stroke="#f9f7ec"
-                strokeWidth={0.75 / Math.sqrt(view.k)}
-                fill="#9db9a7"
-                strokeLinejoin="round"
-              />
+          <svg className="world" width="100%" height="100%" aria-label="Карта мира" role="group">
+            <g transform={'translate(' + (w/2+view.x) + ' ' + (h/2+view.y) + ') scale(' + scale + ') translate(-550 -270)'}>
+              <path d={outlines} className="land" vectorEffect="non-scaling-stroke" />
+              {regions.map(r => (
+                <path key={r.id} d={r.path} data-region={r.id}
+                  className="territory" vectorEffect="non-scaling-stroke"
+                  role="button" aria-label={r.name} aria-haspopup="dialog" tabIndex={-1}
+                  aria-pressed={selected?.id === r.id}
+                  onClick={e => { if (e.detail === 0) select(r) }}
+                  onKeyDown={e => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault()
+                      select(r)
+                    }
+                  }}
+                />
+              ))}
+              {selected && <path className="chosen" d={selected.path}
+                vectorEffect="non-scaling-stroke" pointerEvents="none" />}
             </g>
-            {markers.map((p) => (
-              <g key={p.code} fill="#075d45" stroke="#075d45">
-                <line x1={p.x} y1={p.y} x2={p.left} y2={p.top} strokeWidth="1.7" />
-                <circle cx={p.x} cy={p.y} r="3.5" stroke="white" strokeWidth="1.25" />
-              </g>
-            ))}
           </svg>
-          {markers.map((p) => {
-            const c = countries[p.code],
-              title = c.name + ' · ' + (c.modernCapital ? 'ориентир — ' + c.modernCapital.name : c.capital)
-            return (
-              <button
-                type="button"
-                className="pin"
-                key={p.code}
-                style={{ left: p.left, top: p.top }}
-                aria-label={title}
-                title={title}
-                aria-pressed={p.code === code}
-                onClick={() => show(p.code)}
-              >
-                <img src={flagUrl(p.code)} alt="" draggable={false} />
-              </button>
-            )
-          })}
         </div>
         <div className="map-controls">
-          <Tool label="Приблизить карту" disabled={view.k >= 16} onClick={() => stepZoom(view.k * 1.5)}>
-            <Plus />
-          </Tool>
-          <Tool label="Отдалить карту" disabled={view.k <= 1} onClick={() => stepZoom(view.k / 1.5)}>
-            <Minus />
-          </Tool>
-          <Tool label="Показать весь мир" onClick={reset}>
-            <Scan />
-          </Tool>
+          <Tool label="Приблизить карту" disabled={view.k >= 24} onClick={() => zoom(view.k * 1.5)}><Plus /></Tool>
+          <Tool label="Отдалить карту" disabled={view.k <= 1} onClick={() => zoom(view.k / 1.5)}><Minus /></Tool>
         </div>
       </div>
-      <div className="countries">
-        {represented.map((key) => (
-          <button key={key} onClick={() => show(key === code ? '' : key)} aria-pressed={key === code}>
-            <img src={flagUrl(key)} alt="" />
-            {countries[key].name}
-            <span>{notes.filter((n) => n.country === key).length}</span>
+      <div className="countries" role="group" aria-label="Выбор страны из списка">
+        {regions.map(r => (
+          <button key={r.id} onClick={() => select(r)} aria-haspopup="dialog" aria-pressed={r.id === selected?.id}>
+            {r.name}
           </button>
         ))}
       </div>
-      {code && (
-        <div className="country-list" ref={results}>
-          <div className="section-heading">
-            <h2>{countries[code].name}</h2>
-            <span>
-              {list.length} {bills(list.length)}
-            </span>
-            <Tool label="Закрыть список" onClick={() => select('')}>
-              <X />
-            </Tool>
-          </div>
-          <Grid list={list} open={open} />
-        </div>
-      )}
+      {selected && <CatalogPanel region={selected} open={open} close={() => select(undefined)} />}
     </>
   )
 }

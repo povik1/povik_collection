@@ -1,6 +1,7 @@
 {
   "countries": {
     "empire": {
+      "mapName": "Россия",
       "name": "Российская империя",
       "capital": "Санкт-Петербург",
       "coordinates": [30.3158, 59.9391],
@@ -9,6 +10,7 @@
       "flag": "empire.svg"
     },
     "ussr": {
+      "mapName": "Россия",
       "name": "СССР",
       "capital": "Москва",
       "coordinates": [37.6173, 55.7558],
@@ -37,6 +39,7 @@
       "flag": "belarus.svg"
     },
     "poland-prl": {
+      "mapName": "Польша",
       "name": "Польша (ПНР)",
       "capital": "Варшава",
       "coordinates": [21.01178, 52.22977],
@@ -44,6 +47,7 @@
       "flag": "poland.svg"
     },
     "sfry": {
+      "mapName": "Сербия",
       "name": "Югославия (СФРЮ)",
       "capital": "Белград",
       "coordinates": [20.457, 44.818],
@@ -51,6 +55,7 @@
       "flag": "sfry.svg"
     },
     "fry": {
+      "mapName": "Сербия",
       "name": "Югославия (СРЮ)",
       "capital": "Белград",
       "coordinates": [20.457, 44.818],
@@ -100,6 +105,7 @@
       "flag": "italy.svg"
     },
     "sweden": {
+      "mapId": "752",
       "name": "Швеция",
       "capital": "Стокгольм",
       "coordinates": [18.069, 59.329],
@@ -148,6 +154,7 @@
       "flag": "moldova.svg"
     },
     "transnistria": {
+      "mapName": "Молдова",
       "name": "Приднестровье (Молдова)",
       "capital": "Тирасполь",
       "coordinates": [29.6291, 46.8427],
@@ -836,6 +843,7 @@
         ],
         [
           {
+            "issuer": "Республика Сербская",
             "id": "eu-073", "country": "bosnia", "denomination": "50000 динаров (Республика Сербская)", "year": 1993,
             "photos": [
               { "file": "eu-026-a.jpg", "corners": [256,736,2312,708,2320,1676,264,1712] },

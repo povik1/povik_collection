@@ -4,7 +4,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { albums, countries, notes, represented, usablePhotos, bills, states } from '../src/catalog.ts'
 import { project, ratio } from '../src/geometry.ts'
 import { matches } from '../src/search.ts'
-import { placeFlags } from '../src/camera.ts'
+import { regionCatalog } from '../src/regions.ts'
 import { worldBorders } from '../src/borders.ts'
 import atlas from 'world-atlas/countries-50m.json' with { type: 'json' }
 import { geoContains } from 'd3-geo'
@@ -39,7 +39,7 @@ test('Каталог сохраняет порядок листов и пози�
   }
 })
 
-test('Флаги, столицы и метки относятся к записям коллекции', () => {
+test('Флаги и столицы относятся к записям коллекции', () => {
   assert.deepEqual(represented, [...new Set(notes.map((n) => n.country).filter(Boolean))])
   for (const code of represented) {
     const c = countries[code]
@@ -98,17 +98,46 @@ test('Поиск объединяет условия, сохраняет точ�
   assert.equal(states(2), 'страны')
 })
 
-test('Совпадающие столицы получают отдельные метки с общей точкой привязки', () => {
-  const points = [true, false, true].map((historical, i) => ({ code: String(i), historical, x: 145, y: 100 }))
-  const placed = placeFlags(points, 300, 260)
-  assert.equal(placed.length, 3)
-  assert.equal(placed[0].left, 145)
-  for (const [index, p] of placed.entries()) {
-    assert.equal(p.x, 145)
-    assert.equal(p.y, 100)
-    for (const q of placed.slice(index + 1))
-      assert.ok(Math.abs(p.left - q.left) >= 48 || Math.abs(p.top - q.top) >= 41)
+const land = feature(atlas, worldBorders(atlas))
+const catalog = regionCatalog(land.features, countries, notes)
+test('Карта учитывает каждый экземпляр ровно один раз и сохраняет порядок внутри групп', () => {
+  const ids = list => list.map(n => n.id)
+  assert.deepEqual(ids(catalog.flatMap(r => r.notes)).sort(), ids(notes.filter(n => n.country)).sort())
+  assert.equal(new Set(catalog.map(r => r.id)).size, catalog.length)
+  for (const r of catalog) {
+    assert.ok(land.features.some(f => f.id === r.id))
+    for (const group of r.issuers) {
+      assert.deepEqual(ids(group.notes), ids(notes.filter(n => group.notes.includes(n))))
+    }
   }
+})
+
+test('Эмитенты группируются по современным границам вокруг столиц', () => {
+  for (const [region, name, codes] of [
+    ['688', 'Сербия', ['sfry', 'fry']],
+    ['643', 'Россия', ['empire', 'ussr', 'russia']],
+    ['498', 'Молдова', ['moldova', 'transnistria']],
+    ['616', 'Польша', ['poland-prl']],
+    ['070', 'Босния и Герцеговина', ['bosnia']],
+    ['752', 'Швеция', ['sweden']],
+    ['804', 'Украина', ['ukraine']],
+  ]) {
+    const r = catalog.find(r => r.id === region)
+    assert.equal(r.name, name)
+    for (const code of codes) {
+      assert.deepEqual(r.notes.filter(n => n.country === code), notes.filter(n => n.country === code))
+    }
+  }
+  const rs = catalog.find(r => r.id === '070').issuers.find(g => g.name === 'Республика Сербская')
+  assert.ok(rs.notes.some(n => n.id === 'eu-073'))
+})
+
+test('Будущая купюра Сербии попадёт к двум югославским эмитентам', () => {
+  const current = { name: 'Сербия', coordinates: countries.sfry.coordinates }
+  const list = [{country:'sfry'}, {country:'fry'}, {country:'serbia'}]
+  const grouped = regionCatalog(land.features, {...countries, serbia: current}, list)
+  assert.equal(grouped.length, 1)
+  assert.deepEqual(grouped[0].issuers.map(g => g.name), ['Сербия', countries.sfry.name, countries.fry.name])
 })
 
 test('Карта показывает Крым в границах Украины', () => {

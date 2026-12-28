@@ -86,5 +86,5 @@ export function usePanZoom(maxScale: number, keepInFrame: boolean) {
       if (!(e.target as Element).closest('button')) zoom(view.k > 1 ? 1 : 2, fromCenter(e.clientX, e.clientY))
     },
   }
-  return { ref, view, zoom, handlers, dragging, reset: () => set(origin) }
+  return { ref, view, zoom, center: (v: View) => set(bound(v)), handlers, dragging, reset: () => set(origin) }
 }

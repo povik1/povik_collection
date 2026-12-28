@@ -4,6 +4,8 @@ export interface Country {
   name: string
   capital: string
   coordinates: number[]
+  mapId?: string
+  mapName?: string
   historical?: boolean
   modernCapital?: { name: string; coordinates: number[] }
   flag: string
@@ -14,6 +16,7 @@ export interface Entry {
   country: string | null
   denomination: string | null
   year: number | null
+  issuer?: string
   description?: string
   pockets?: number
   photos: (Photo | null)[] | null
