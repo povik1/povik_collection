@@ -147,8 +147,8 @@ export function AlbumBook({ album, page, open, animateOpen }: Props) {
           }}
           onClickCapture={e => { if (swiped.current && e.detail) { e.stopPropagation(); swiped.current = false } }}
         >
-          <div className="board left" inert={turning && forward}>{face(left, true)}</div>
-          <div className="board right" inert={turning && !forward}>{face(right, false)}</div>
+          <div className="board left" inert={turning}>{face(left, true)}</div>
+          <div className="board right" inert={turning}>{face(right, false)}</div>
           {turning && (
             <div key={from + '-' + page} className={'flipping ' + (forward ? 'ahead' : 'behind')} inert
               onAnimationEnd={e => { if (e.target === e.currentTarget) setFrom(null) }}>
