@@ -14,6 +14,8 @@ export interface Entry {
   country: string | null
   denomination: string | null
   year: number | null
+  description?: string
+  pockets?: number
   photos: (Photo | null)[] | null
 }
 export type Note = Entry & { albumId: string; page: number }

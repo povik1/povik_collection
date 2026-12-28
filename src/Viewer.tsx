@@ -15,7 +15,7 @@ import {
   Maximize2,
   Minimize2,
 } from 'lucide-react'
-import { countryName, faceName, noteLabel, usablePhotos, type Note } from './catalog'
+import { albums, flagUrl, countryName, faceName, noteLabel, usablePhotos, type Note } from './catalog'
 import { Arrows, Tool } from './Controls'
 import { Picture, Missing } from './Picture'
 import { ratio } from './geometry'
@@ -24,10 +24,10 @@ import { usePanZoom } from './usePanZoom'
 const initial = { rotation: 0, x: 1, y: 1 }
 type Direction = 'left' | 'right' | 'up' | 'down'
 
-function PhotoViewer({ note, wide, expand }: { note: Note; wide: boolean; expand: () => void }) {
+function PhotoViewer({ note, wide, expand, reverse }: { note: Note; reverse: boolean; wide: boolean; expand: () => void }) {
   const [errors, fail] = useState<number[]>([])
   const shots = usablePhotos(note).filter((p) => !errors.includes(p.index))
-  const [index, change] = useState(0)
+  const [index, change] = useState(reverse && shots.length > 1 ? 1 : 0)
   const shot = shots[index] ?? shots[0]
   const [{ rotation, x, y }, adjust] = useState(initial)
   const { ref, view, zoom, handlers, dragging, reset } = usePanZoom(6, false)
@@ -183,11 +183,13 @@ function PhotoViewer({ note, wide, expand }: { note: Note; wide: boolean; expand
 
 export function Viewer({
   list,
+  reverse,
   index,
   move,
   close,
 }: {
   list: Note[]
+  reverse: boolean
   index: number
   move: (n: number) => void
   close: () => void
@@ -195,6 +197,7 @@ export function Viewer({
   const dialog = useRef<HTMLDialogElement>(null)
   const [wide, expand] = useState(false)
   const note = list[index]
+  const album = albums.find(a => a.id === note.albumId)!
   useEffect(() => {
     const el = dialog.current!
     const original = document.body.style.overflow
@@ -235,20 +238,17 @@ export function Viewer({
           <X />
         </Tool>
       </div>
-      <PhotoViewer key={note.id} note={note} wide={wide} expand={() => expand(!wide)} />
+      <div className="note-title">
+        {note.country && <img src={flagUrl(note.country)} alt="" />}
+        <div><h2>{note.denomination ?? 'Номинал не указан'}</h2>
+          <p>{countryName(note)} · {note.year ?? 'Год не указан'}</p></div>
+      </div>
+      <PhotoViewer reverse={reverse} key={note.id} note={note} wide={wide} expand={() => expand(!wide)} />
+      {note.description && <p className="note-story">{note.description}</p>}
       <dl className="metadata">
-        <div>
-          <dt>Страна</dt>
-          <dd>{countryName(note)}</dd>
-        </div>
-        <div>
-          <dt>Номинал купюры</dt>
-          <dd>{note.denomination ?? 'Не указан'}</dd>
-        </div>
-        <div>
-          <dt>Год выпуска</dt>
-          <dd>{note.year ?? 'Не указан'}</dd>
-        </div>
+        <div><dt>Альбом</dt><dd>{album.name}</dd></div>
+        <div><dt>Лист</dt><dd>{note.page + 1} из {album.pages.length}</dd></div>
+        <div><dt>Ячейка</dt><dd>{album.pages[note.page].indexOf(note) + 1}</dd></div>
       </dl>
     </dialog>
   )

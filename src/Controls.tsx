@@ -3,7 +3,7 @@ import { forwardRef, type ButtonHTMLAttributes } from 'react'
 import { countryName, noteLabel, type Note } from './catalog'
 import { Thumbnail } from './Picture'
 
-export type OpenNote = (note: Note, list: Note[]) => void
+export type OpenNote = (note: Note, list: Note[], reverse?: boolean) => void
 
 export const Tool = forwardRef<
   HTMLButtonElement,

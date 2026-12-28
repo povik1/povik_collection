@@ -1,13 +1,9 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import {
-  ArrowLeft,
   ArrowRight,
-  ChevronLeft,
-  ChevronRight,
   Search,
   X,
   Menu,
-  BookOpen,
   SearchX,
 } from 'lucide-react'
 import {
@@ -19,13 +15,13 @@ import {
   represented,
   countryName,
   usablePhotos,
-  type Album,
   type Note,
 } from './catalog'
 import { matches } from './search'
 import { Mark, Engraving, Drawing, Cover } from './Ornaments'
 import { Thumbnail } from './Picture'
 import { Arrows, Grid, Card, Tool, type OpenNote } from './Controls'
+import { AlbumBook } from './AlbumBook'
 import { Viewer } from './Viewer'
 const Geography = lazy(() => import('./Geography'))
 
@@ -189,93 +185,6 @@ function Albums() {
   )
 }
 
-function AlbumPage({ album, page, open }: { album: Album; page: number; open: OpenNote }) {
-  const start = useRef<[number, number]>([0, 0])
-  const move = (i: number) => {
-    if (i >= 0 && i < album.pages.length) window.location.hash = 'albums/' + album.id + '/' + (i + 1)
-  }
-  useEffect(() => {
-    function onKey(e: KeyboardEvent) {
-      if (document.querySelector('dialog[open]') || e.altKey || e.metaKey || e.ctrlKey) return
-      if (e.key === 'ArrowLeft') move(page - 1)
-      if (e.key === 'ArrowRight') move(page + 1)
-    }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  })
-  return (
-    <>
-      <a className="back" href="#albums">
-        <ArrowLeft />
-        Альбомы
-      </a>
-      <div className="section-heading album-heading">
-        <h1>{album.name}</h1>
-        <span>
-          {album.notes.length} {bills(album.notes.length)}
-        </span>
-      </div>
-      {album.pages.length === 0 ? (
-        <div className="empty">
-          <BookOpen />
-          <h2>В этом альбоме пока нет купюр</h2>
-          <a className="text-link" href="#albums">
-            К альбомам
-          </a>
-        </div>
-      ) : (
-        <section
-          className={album.pages[page].length === 2 ? 'sheet pair' : 'sheet'}
-          aria-label={'Лист ' + (page + 1)}
-          onTouchStart={(e) => {
-            start.current = [e.touches[0].clientX, e.touches[0].clientY]
-          }}
-          onTouchEnd={(e) => {
-            if (e.changedTouches.length !== 1) return
-            const dx = e.changedTouches[0].clientX - start.current[0],
-              dy = e.changedTouches[0].clientY - start.current[1]
-            if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 2) move(page - Math.sign(dx))
-          }}
-        >
-          <div className="section-heading sheet-heading">
-            <h2>
-              Лист {page + 1} <span>из {album.pages.length}</span>
-            </h2>
-            <Arrows index={page} count={album.pages.length} move={move} item="лист" />
-          </div>
-          <Grid key={page} list={album.pages[page]} open={open} order={album.notes} />
-          <nav className="pagination" aria-label="Листы альбома">
-            <Tool label="Лист назад" disabled={page === 0} onClick={() => move(page - 1)}>
-              <ChevronLeft />
-            </Tool>
-            {album.pages.map((_, i) => {
-              if (album.pages.length > 7 && i > 0 && i < album.pages.length - 1 && Math.abs(page - i) > 1)
-                return i === page - 2 || i === page + 2 ? <span key={i}>…</span> : null
-              return (
-                <button
-                  key={i}
-                  aria-label={'Лист ' + (i + 1)}
-                  aria-current={i === page ? 'page' : undefined}
-                  onClick={() => move(i)}
-                >
-                  {i + 1}
-                </button>
-              )
-            })}
-            <Tool
-              label="Лист вперёд"
-              disabled={page === album.pages.length - 1}
-              onClick={() => move(page + 1)}
-            >
-              <ChevronRight />
-            </Tool>
-          </nav>
-        </section>
-      )}
-    </>
-  )
-}
-
 function SearchPage({ open }: { open: OpenNote }) {
   const [query, search] = useState('')
   const [album, filter] = useState('')
@@ -346,17 +255,19 @@ function SearchPage({ open }: { open: OpenNote }) {
 
 export default function App() {
   const [hash, setHash] = useState(location.hash)
-  const [viewer, show] = useState<{ list: Note[]; index: number } | null>(null)
+  const [viewer, show] = useState<{ list: Note[]; index: number; reverse: boolean } | null>(null)
   const [route, albumId, leaf] = hash.slice(1).split('/')
   const section = tabs.find((t) => t.id === route)?.id ?? 'home'
   const album = albums.find((a) => a.id === albumId)
-  const page = album?.pages[Number(leaf) - 1] ? Number(leaf) - 1 : 0
-  const open: OpenNote = (note, list) => show({ list, index: list.indexOf(note) })
+  const end = Math.max(1, album?.pages.length ?? 0)
+  const page = leaf === 'cover' ? -1 : leaf === 'end' ? end : album?.pages[Number(leaf) - 1] ? Number(leaf) - 1 : 0
+  const open: OpenNote = (note, list, reverse = false) => show({ list, index: list.indexOf(note), reverse })
   useEffect(() => {
-    function change() {
+    function change(e: HashChangeEvent) {
       show(null)
       setHash(location.hash)
-      window.scrollTo(0, 0)
+      const albumPath = (url: string) => new URL(url).hash.match(/^#albums\/[^/]+/)?.[0]
+      if (!albumPath(e.newURL) || albumPath(e.oldURL) !== albumPath(e.newURL)) window.scrollTo(0, 0)
     }
     window.addEventListener('hashchange', change)
     return () => window.removeEventListener('hashchange', change)
@@ -372,7 +283,7 @@ export default function App() {
   function close() {
     const selected = viewer?.list[viewer.index]
     show(null)
-    if (section === 'albums' && selected && page !== selected.page) {
+    if (section === 'albums' && selected && page !== selected.page && !(viewer?.reverse && page === selected.page + 1)) {
       history.replaceState(null, '', '#albums/' + selected.albumId + '/' + (selected.page + 1))
       setHash(location.hash)
     }
@@ -382,7 +293,7 @@ export default function App() {
       <Header section={section} />
       <main className={'wrap main page-' + section}>
         {section === 'home' && <Home open={open} />}
-        {section === 'albums' && (album ? <AlbumPage album={album} page={page} open={open} /> : <Albums />)}
+        {section === 'albums' && (album ? <AlbumBook key={album.id} album={album} animateOpen={!leaf} page={page} open={open} /> : <Albums />)}
         {section === 'search' && <SearchPage open={open} />}
         {section === 'map' && (
           <Suspense fallback={<div className="empty">Загрузка карты…</div>}>
@@ -394,7 +305,8 @@ export default function App() {
         <Viewer
           list={viewer.list}
           index={viewer.index}
-          move={(i) => show({ ...viewer, index: i })}
+          reverse={viewer.reverse}
+          move={(i) => show({ ...viewer, index: i, reverse: false })}
           close={close}
         />
       )}
