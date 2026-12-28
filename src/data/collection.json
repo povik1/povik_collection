@@ -128,6 +128,30 @@
       "capital": "Вильнюс",
       "coordinates": [25.28, 54.687],
       "flag": "lithuania.svg"
+    },
+    "hungary": {
+      "name": "Венгрия",
+      "capital": "Будапешт",
+      "coordinates": [19.0408, 47.4983],
+      "flag": "hungary.svg"
+    },
+    "romania": {
+      "name": "Румыния",
+      "capital": "Бухарест",
+      "coordinates": [26.0978, 44.4133],
+      "flag": "romania.svg"
+    },
+    "moldova": {
+      "name": "Молдова",
+      "capital": "Кишинёв",
+      "coordinates": [28.8353, 47.0228],
+      "flag": "moldova.svg"
+    },
+    "transnistria": {
+      "name": "Приднестровье (Молдова)",
+      "capital": "Тирасполь",
+      "coordinates": [29.6291, 46.8427],
+      "flag": "transnistria.svg"
     }
   },
   "albums": [
@@ -548,6 +572,121 @@
             "photos": [
               { "file": "eu-019-a.jpg", "corners": [658,1178,2214,1142,2218,1840,678,1864] },
               { "file": "eu-019-b.jpg", "corners": [594,1144,2178,1126,2174,1832,616,1828] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-086", "country": "hungary", "denomination": "500 форинтов", "year": 2011,
+            "photos": [
+              { "file": "eu-img-019.jpg", "corners": [80,136,1372,124,1372,712,96,716] },
+              { "file": "eu-img-020.jpg", "corners": [240,316,1416,272,1412,824,252,836] }
+            ]
+          },
+          {
+            "id": "eu-087", "country": "hungary", "denomination": "50 форинтов", "year": 1980,
+            "photos": [
+              { "file": "eu-img-019.jpg", "corners": [88,808,1468,796,1456,1384,104,1396] },
+              { "file": "eu-img-020.jpg", "corners": [176,912,1416,908,1404,1448,188,1424] }
+            ]
+          },
+          {
+            "id": "eu-088", "country": "hungary", "denomination": "20 форинтов", "year": 1969,
+            "photos": [
+              { "file": "eu-img-019.jpg", "corners": [88,1472,1420,1476,1400,2020,112,2020] },
+              { "file": "eu-img-020.jpg", "corners": [220,1504,1424,1524,1412,2036,244,1976] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-089", "country": "romania", "denomination": "50 леев", "year": 2005,
+            "photos": [
+              { "file": "eu-img-021.jpg", "corners": [172,360,1196,364,1180,920,184,920] },
+              { "file": "eu-img-022.jpg", "corners": [248,312,1288,240,1296,832,276,868] }
+            ]
+          },
+          {
+            "id": "eu-090", "country": "romania", "denomination": "10 леев", "year": 2018,
+            "photos": [
+              { "file": "eu-img-021.jpg", "corners": [232,1016,1164,1008,1164,1500,252,1508] },
+              { "file": "eu-img-022.jpg", "corners": [294,952,1248,940,1244,1448,314,1448] }
+            ]
+          },
+          {
+            "id": "eu-091", "country": "romania", "denomination": "5 леев", "year": 2005,
+            "photos": [
+              { "file": "eu-img-021.jpg", "corners": [222,1614,1084,1602,1078,2020,244,2026] },
+              { "file": "eu-img-022.jpg", "corners": [392,1552,1288,1564,1284,2008,412,1984] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-092", "country": "moldova", "denomination": "100 леев", "year": 2015,
+            "photos": [
+              { "file": "eu-img-023.jpg", "corners": [276,224,1320,212,1324,724,284,736] },
+              { "file": "eu-img-024.jpg", "corners": [224,300,1216,288,1212,784,228,788] }
+            ]
+          },
+          {
+            "id": "eu-093", "country": "moldova", "denomination": "50 леев", "year": 2015,
+            "photos": [
+              { "file": "eu-img-023.jpg", "corners": [440,912,1384,900,1388,1380,448,1384] },
+              { "file": "eu-img-024.jpg", "corners": [176,956,1068,952,1060,1396,184,1396] }
+            ]
+          },
+          {
+            "id": "eu-094", "country": "moldova", "denomination": "20 леев", "year": 2015,
+            "photos": [
+              { "file": "eu-img-023.jpg", "corners": [368,1556,1304,1556,1304,2024,376,2020] },
+              { "file": "eu-img-024.jpg", "corners": [264,1560,1140,1556,1132,1976,276,1980] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-095", "country": "romania", "denomination": "10000 леев", "year": 2000,
+            "photos": [
+              { "file": "eu-img-025.jpg", "corners": [92,412,1216,404,1208,904,108,908] },
+              { "file": "eu-img-026.jpg", "corners": [188,480,1228,464,1232,928,200,940] }
+            ]
+          },
+          {
+            "id": "eu-096", "country": "romania", "denomination": "1 лей", "year": 2018,
+            "photos": [
+              { "file": "eu-img-025.jpg", "corners": [300,1052,1172,1068,1156,1500,304,1488] },
+              { "file": "eu-img-026.jpg", "corners": [228,1092,1056,1068,1060,1480,236,1508] }
+            ]
+          },
+          {
+            "id": "eu-097", "country": "moldova", "denomination": "1 лей", "year": 2002,
+            "photos": [
+              { "file": "eu-img-025.jpg", "corners": [400,1648,1176,1656,1168,2024,404,2012] },
+              { "file": "eu-img-026.jpg", "corners": [230,1662,980,1642,980,2004,240,2020] }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "eu-098", "country": "transnistria", "denomination": "10 рублей", "year": 1994,
+            "photos": [
+              { "file": "eu-img-027.jpg", "corners": [216,420,1064,424,1064,812,212,808] },
+              { "file": "eu-img-028.jpg", "corners": [416,292,1350,246,1378,668,426,710] }
+            ]
+          },
+          {
+            "id": "eu-099", "country": "transnistria", "denomination": "5 рублей", "year": 1994,
+            "photos": [
+              { "file": "eu-img-027.jpg", "corners": [192,1004,1048,988,1056,1376,196,1400] },
+              { "file": "eu-img-028.jpg", "corners": [452,908,1412,892,1428,1336,452,1348] }
+            ]
+          },
+          {
+            "id": "eu-100", "country": "transnistria", "denomination": "1 рубль", "year": 2007,
+            "photos": [
+              { "file": "eu-img-027.jpg", "corners": [212,1592,1104,1576,1108,1960,212,1984] },
+              { "file": "eu-img-028.jpg", "corners": [408,1576,1424,1564,1436,2008,412,2020] }
             ]
           }
         ],
